@@ -1,0 +1,1128 @@
+id;data;obra;nota_fiscal;fornecedor;cnpj;material;categoria;unidade;quantidade;preco_unitario;valor_total;tipo;comprador
+1;2026-01-06;Galpão Serra;2057;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;8,5;136,48;1160,08;Compra;Fernanda
+2;2026-01-06;Galpão Serra;2057;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;14,0;127,01;1778,14;Compra;Carlos
+3;2026-01-06;Galpão Serra;6070;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;67,0;15,07;1009,69;Compra;Carlos
+4;2026-01-06;Galpão Serra;7360;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;22,0;67,23;1479,06;Compra;Fernanda
+5;2026-01-06;Galpão Serra;7360;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;5,0;500,04;2500,2;Compra;Rodrigo
+6;2026-01-06;Reforma Escola Municipal;8493;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;147,0;38,18;5612,46;Compra;Fernanda
+7;2026-01-07;Residencial Ipê;8181;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;91,0;39,44;3589,04;Compra;Fernanda
+8;2026-01-08;Reforma Escola Municipal;2112;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;28,0;126,4;3539,2;Compra;Rodrigo
+9;2026-01-08;Reforma Escola Municipal;2112;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;13,0;134,0;1742,0;Compra;Carlos
+10;2026-01-08;Reforma Escola Municipal;4611;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;8,0;99,87;798,96;Compra;Carlos
+11;2026-01-08;Reforma Escola Municipal;4611;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;28,0;147,12;4119,36;Compra;Rodrigo
+12;2026-01-09;Galpão Serra;6016;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;150,0;14,52;2178,0;Compra;Carlos
+13;2026-01-09;Galpão Serra;6016;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;22,0;118,77;2612,94;Compra;Rodrigo
+14;2026-01-09;Galpão Serra;6016;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;98,0;32,59;3193,82;Compra;Fernanda
+15;2026-01-09;Reforma Escola Municipal;2145;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;2,5;133,67;334,17;Compra;Rodrigo
+16;2026-01-10;Galpão Serra;8309;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;9,0;322,31;2900,79;Compra;Carlos
+17;2026-01-10;Galpão Serra;8309;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;6,0;183,29;1099,74;Compra;Rodrigo
+18;2026-01-10;Reforma Escola Municipal;4618;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;2,0;96,71;193,42;Compra;Carlos
+19;2026-01-10;Reforma Escola Municipal;4618;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;19,0;142,62;2709,78;Compra;Rodrigo
+20;2026-01-10;Reforma Escola Municipal;6101;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;198,0;14,34;2839,32;Compra;Carlos
+21;2026-01-10;Residencial Ipê;2006;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;28,25;131,98;3728,43;Compra;Carlos
+22;2026-01-10;Residencial Ipê;2006;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;19,0;124,91;2373,29;Compra;Fernanda
+23;2026-01-10;Residencial Ipê;5936;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;90,0;14,27;1284,3;Compra;Rodrigo
+24;2026-01-10;Residencial Ipê;5936;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;18,0;117,76;2119,68;Compra;Fernanda
+25;2026-01-10;Residencial Ipê;7685;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;579,98;1739,94;Compra;Carlos
+26;2026-01-10;Residencial Ipê;7685;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;5,0;232,28;1161,4;Compra;Carlos
+27;2026-01-10;Residencial Ipê;7685;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;8,0;79,51;636,08;Compra;Carlos
+28;2026-01-12;Galpão Serra;7824;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;11,0;241,41;2655,51;Compra;Fernanda
+29;2026-01-12;Galpão Serra;8125;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;35,25;535,51;18876,73;Compra;Rodrigo
+30;2026-01-12;Galpão Serra;8376;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;170,0;39,48;6711,6;Compra;Carlos
+31;2026-01-12;Galpão Serra;8376;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;199,0;17,43;3468,57;Compra;Carlos
+32;2026-01-12;Galpão Serra;8376;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;1621,0;2,36;3825,56;Compra;Carlos
+33;2026-01-12;Reforma Escola Municipal;5445;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;87,0;14,55;1265,85;Compra;Carlos
+34;2026-01-12;Reforma Escola Municipal;5445;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;107,0;35,52;3800,64;Compra;Carlos
+35;2026-01-12;Reforma Escola Municipal;5445;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;57,0;51,16;2916,12;Compra;Carlos
+36;2026-01-12;Reforma Escola Municipal;5445;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;38,0;19,02;722,76;Compra;Fernanda
+37;2026-01-12;Residencial Ipê;5984;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;192,0;14,46;2776,32;Compra;Rodrigo
+38;2026-01-12;Residencial Ipê;5984;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;30,0;118,75;3562,5;Compra;Carlos
+39;2026-01-13;Galpão Serra;6088;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;96,0;33,13;3180,48;Compra;Carlos
+40;2026-01-13;Galpão Serra;6088;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;52,0;119,69;6223,88;Compra;Carlos
+41;2026-01-14;Galpão Serra;7829;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;2,0;78,65;157,3;Compra;Carlos
+42;2026-01-14;Galpão Serra;7829;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;6,0;238,88;1433,28;Compra;Rodrigo
+43;2026-01-14;Residencial Ipê;5226;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;144,0;33,94;4887,36;Compra;Fernanda
+44;2026-01-14;Residencial Ipê;8226;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;12,0;325,66;3907,92;Compra;Carlos
+45;2026-01-14;Residencial Ipê;8226;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;7,0;183,53;1284,71;Compra;Rodrigo
+46;2026-01-14;Residencial Ipê;8226;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;22,0;87,76;1930,72;Compra;Rodrigo
+47;2026-01-14;Residencial Ipê;8270;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;166,0;25,25;4191,5;Compra;Rodrigo
+48;2026-01-15;Galpão Serra;8386;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;70,0;39,22;2745,4;Compra;Carlos
+49;2026-01-15;Reforma Escola Municipal;5419;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;22,0;34,91;768,02;Compra;Rodrigo
+50;2026-01-15;Reforma Escola Municipal;5419;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;44,0;51,62;2271,28;Compra;Carlos
+51;2026-01-15;Residencial Ipê;8244;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;54,0;39,52;2134,08;Compra;Carlos
+52;2026-01-16;Galpão Serra;6005;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;73,0;32,58;2378,34;Compra;Carlos
+53;2026-01-16;Galpão Serra;6005;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;33,0;114,57;3780,81;Compra;Fernanda
+54;2026-01-16;Galpão Serra;6005;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;139,0;14,19;1972,41;Compra;Fernanda
+55;2026-01-16;Galpão Serra;7814;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;7,0;80,54;563,78;Compra;Rodrigo
+56;2026-01-16;Residencial Ipê;4539;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;14,0;142,46;1994,44;Compra;Carlos
+57;2026-01-16;Residencial Ipê;4539;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;20,25;96,46;1953,31;Compra;Carlos
+58;2026-01-16;Residencial Ipê;5289;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;44,0;51,15;2250,6;Compra;Carlos
+59;2026-01-16;Residencial Ipê;5289;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;48,0;36,21;1738,08;Compra;Fernanda
+60;2026-01-16;Residencial Ipê;5289;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;48,0;20,27;972,96;Compra;Fernanda
+61;2026-01-16;Residencial Ipê;5289;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;101,0;14,51;1465,51;Compra;Carlos
+62;2026-01-17;Galpão Serra;7299;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;98,0;67,43;6608,14;Compra;Fernanda
+63;2026-01-17;Galpão Serra;7299;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;2,0;491,88;983,76;Compra;Rodrigo
+64;2026-01-17;Galpão Serra;7299;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;101,0;21,52;2173,52;Compra;Fernanda
+65;2026-01-17;Residencial Ipê;7635;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;5,0;563,9;2819,5;Compra;Rodrigo
+66;2026-01-17;Residencial Ipê;7635;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;28,0;44,92;1257,76;Compra;Fernanda
+67;2026-01-17;Residencial Ipê;7635;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;9,0;77,44;696,96;Compra;Carlos
+68;2026-01-17;Residencial Ipê;7635;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;6,0;232,8;1396,8;Compra;Rodrigo
+69;2026-01-17;Residencial Ipê;8173;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;901,0;2,38;2144,38;Compra;Fernanda
+70;2026-01-17;Residencial Ipê;8173;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;587,0;4,2;2465,4;Compra;Fernanda
+71;2026-01-17;Residencial Ipê;8173;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;199,0;24,09;4793,91;Compra;Rodrigo
+72;2026-01-17;Residencial Ipê;8215;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;6,0;336,4;2018,4;Compra;Carlos
+73;2026-01-19;Galpão Serra;8330;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1772,0;4,17;7389,24;Compra;Carlos
+74;2026-01-19;Galpão Serra;8330;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;191,0;25,41;4853,31;Compra;Rodrigo
+75;2026-01-19;Reforma Escola Municipal;5492;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;74,0;35,79;2648,46;Compra;Carlos
+76;2026-01-19;Reforma Escola Municipal;7894;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;12,0;79,36;952,32;Compra;Rodrigo
+77;2026-01-19;Reforma Escola Municipal;7894;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;555,25;1665,75;Compra;Rodrigo
+78;2026-01-19;Residencial Ipê;1970;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;23,0;125,26;2880,98;Compra;Fernanda
+79;2026-01-19;Residencial Ipê;7591;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;5,0;243,46;1217,3;Compra;Carlos
+80;2026-01-19;Residencial Ipê;7591;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;4,0;563,76;2255,04;Compra;Carlos
+81;2026-01-20;Galpão Serra;8280;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;123,0;39,24;4826,52;Compra;Carlos
+82;2026-01-20;Reforma Escola Municipal;6174;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;59,0;14,4;849,6;Compra;Rodrigo
+83;2026-01-20;Reforma Escola Municipal;8353;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;11,0;180,42;1984,62;Compra;Fernanda
+84;2026-01-20;Residencial Ipê;5960;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;79,0;31,33;2475,07;Compra;Rodrigo
+85;2026-01-21;Reforma Escola Municipal;5451;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;-23,0;35,09;-807,07;Devolução;Carlos
+86;2026-01-21;Reforma Escola Municipal;5451;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;20,0;20,12;402,4;Compra;Rodrigo
+87;2026-01-21;Reforma Escola Municipal;5451;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;85,0;13,96;1186,6;Compra;Carlos
+88;2026-01-21;Reforma Escola Municipal;5493;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;58,0;35,62;2065,96;Compra;Fernanda
+89;2026-01-21;Reforma Escola Municipal;7389;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;127,0;21,55;2736,85;Compra;Rodrigo
+90;2026-01-21;Residencial Ipê;7626;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;11,0;79,34;872,74;Compra;Carlos
+91;2026-01-21;Residencial Ipê;7626;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;5,0;555,04;2775,2;Compra;Carlos
+92;2026-01-21;Residencial Ipê;7626;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;9,0;244,53;2200,77;Compra;Fernanda
+93;2026-01-21;Residencial Ipê;7626;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;40,0;46,65;1866,0;Compra;Carlos
+94;2026-01-22;Reforma Escola Municipal;7433;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;83,0;67,54;5605,82;Compra;Fernanda
+95;2026-01-23;Galpão Serra;7322;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;13,0;21,54;280,02;Compra;Fernanda
+96;2026-01-23;Residencial Ipê;7658;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;4,0;77,57;310,28;Compra;Rodrigo
+97;2026-01-23;Residencial Ipê;7658;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;5,0;233,83;1169,15;Compra;Fernanda
+98;2026-01-24;Galpão Serra;8124;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;32,0;522,53;16720,96;Compra;Rodrigo
+99;2026-01-24;Galpão Serra;8303;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;149,0;18,04;2687,96;Compra;Fernanda
+100;2026-01-24;Residencial Ipê;5183;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;58,0;35,42;2054,36;Compra;Fernanda
+101;2026-01-24;Residencial Ipê;5183;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;47,0;50,94;2394,18;Compra;Rodrigo
+102;2026-01-24;Residencial Ipê;5183;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;83,0;14,56;1208,48;Compra;Fernanda
+103;2026-01-24;Residencial Ipê;5183;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;71,0;18,93;1344,03;Compra;Fernanda
+104;2026-01-24;Residencial Ipê;5240;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;120,0;14,6;1752,0;Compra;Rodrigo
+105;2026-01-24;Residencial Ipê;5240;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;94,0;35,16;3305,04;Compra;Carlos
+106;2026-01-24;Residencial Ipê;5240;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;78,0;50,93;3972,54;Compra;Fernanda
+107;2026-01-24;Residencial Ipê;7182;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;4,0;501,77;2007,08;Compra;Carlos
+108;2026-01-24;Residencial Ipê;7182;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;23,0;21,62;497,26;Compra;Carlos
+109;2026-01-24;Residencial Ipê;7670;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;-1,0;81,08;-81,08;Devolução;Fernanda
+110;2026-01-24;Residencial Ipê;8195;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;9,0;177,09;1593,81;Compra;Fernanda
+111;2026-01-24;Residencial Ipê;8195;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;19,0;321,27;6104,13;Compra;Rodrigo
+112;2026-01-26;Galpão Serra;7261;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;13,0;52,46;681,98;Compra;Fernanda
+113;2026-01-26;Galpão Serra;7261;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;113,0;22,16;2504,08;Compra;Rodrigo
+114;2026-01-26;Galpão Serra;7261;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;6,0;484,82;2908,92;Compra;Carlos
+115;2026-01-26;Galpão Serra;8121;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;20,0;508,33;10166,6;Compra;Fernanda
+116;2026-01-26;Residencial Ipê;5237;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;110,0;14,21;1563,1;Compra;Rodrigo
+117;2026-01-26;Residencial Ipê;5237;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;54,0;52,12;2814,48;Compra;Rodrigo
+118;2026-01-26;Residencial Ipê;5237;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;63,0;35,26;2221,38;Compra;Carlos
+119;2026-01-26;Residencial Ipê;5237;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;60,0;19,09;1145,4;Compra;Rodrigo
+120;2026-01-26;Residencial Ipê;8140;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;1386,0;2,41;3340,26;Compra;Carlos
+121;2026-01-27;Galpão Serra;8395;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;174,0;39,27;6832,98;Compra;Rodrigo
+122;2026-01-27;Galpão Serra;8395;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3123,0;2,44;7620,12;Compra;Rodrigo
+123;2026-01-27;Galpão Serra;8395;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;2405,0;4,01;9644,05;Compra;Rodrigo
+124;2026-01-27;Galpão Serra;8395;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;40,0;25,42;1016,8;Compra;Fernanda
+125;2026-01-27;Reforma Escola Municipal;6121;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;76,0;14,93;1134,68;Compra;Fernanda
+126;2026-01-27;Reforma Escola Municipal;6121;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;27,0;115,7;3123,9;Compra;Carlos
+127;2026-01-27;Reforma Escola Municipal;6121;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;80,0;32,49;2599,2;Compra;Fernanda
+128;2026-01-27;Residencial Ipê;5201;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;17,0;19,55;332,35;Compra;Rodrigo
+129;2026-01-28;Reforma Escola Municipal;7396;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;19,0;54,45;1034,55;Compra;Fernanda
+130;2026-01-28;Reforma Escola Municipal;7396;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;114,0;67,03;7641,42;Compra;Fernanda
+131;2026-01-28;Reforma Escola Municipal;7418;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;20,0;55,68;1113,6;Compra;Fernanda
+132;2026-01-28;Reforma Escola Municipal;7418;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;65,0;66,43;4317,95;Compra;Carlos
+133;2026-01-28;Residencial Ipê;7203;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;1,0;498,13;498,13;Compra;Rodrigo
+134;2026-01-28;Residencial Ipê;7203;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;90,0;68,39;6155,1;Compra;Carlos
+135;2026-01-28;Residencial Ipê;7206;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;27,0;22,1;596,7;Compra;Carlos
+136;2026-01-28;Residencial Ipê;7206;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;3,0;56,08;168,24;Compra;Rodrigo
+137;2026-01-28;Residencial Ipê;8113;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1215,0;4,2;5103,0;Compra;Carlos
+138;2026-01-28;Residencial Ipê;8113;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;78,0;39,78;3102,84;Compra;Rodrigo
+139;2026-01-28;Residencial Ipê;8113;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;11,0;17,71;194,81;Compra;Rodrigo
+140;2026-01-29;Residencial Ipê;8126;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;194,0;39,8;7721,2;Compra;Rodrigo
+141;2026-01-30;Reforma Escola Municipal;6173;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;51,0;121,91;6217,41;Compra;Rodrigo
+142;2026-01-30;Reforma Escola Municipal;6173;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;86,0;33,22;2856,92;Compra;Rodrigo
+143;2026-01-31;Galpão Serra;7801;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;12,0;234,68;2816,16;Compra;Fernanda
+144;2026-01-31;Reforma Escola Municipal;7888;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;27,0;45,7;1233,9;Compra;Carlos
+145;2026-01-31;Reforma Escola Municipal;7888;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;6,0;237,48;1424,88;Compra;Carlos
+146;2026-01-31;Reforma Escola Municipal;7888;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;12,0;81,32;975,84;Compra;Carlos
+147;2026-01-31;Reforma Escola Municipal;8429;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;97,0;24,25;2352,25;Compra;Fernanda
+148;2026-01-31;Residencial Ipê;4503;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;28,0;101,7;2847,6;Compra;Fernanda
+149;2026-01-31;Residencial Ipê;5229;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;20,0;52,25;1045,0;Compra;Rodrigo
+150;2026-01-31;Residencial Ipê;5249;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;44,0;35,4;1557,6;Compra;Carlos
+151;2026-01-31;Residencial Ipê;5249;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;99,0;14,44;1429,56;Compra;Rodrigo
+152;2026-02-02;Residencial Ipê;5986;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;63,0;14,45;910,35;Compra;Carlos
+153;2026-02-02;Residencial Ipê;5986;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;58,0;116,69;6768,02;Compra;Fernanda
+154;2026-02-02;Residencial Ipê;5986;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;52,0;31,52;1639,04;Compra;Carlos
+155;2026-02-02;Residencial Ipê;8198;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;320,0;4,19;1340,8;Compra;Rodrigo
+156;2026-02-02;Residencial Ipê;8198;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;984,0;2,43;2391,12;Compra;Fernanda
+157;2026-02-02;Residencial Ipê;8198;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;32,0;23,94;766,08;Compra;Fernanda
+158;2026-02-03;Galpão Serra;4552;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;13,0;147,06;1911,78;Compra;Rodrigo
+159;2026-02-03;Galpão Serra;4552;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;5,0;98,98;494,9;Compra;Rodrigo
+160;2026-02-03;Residencial Ipê;5245;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;70,0;51,54;3607,8;Compra;Fernanda
+161;2026-02-03;Residencial Ipê;7656;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;12,0;250,03;3000,36;Compra;Carlos
+162;2026-02-03;Residencial Ipê;7711;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;3,0;246,84;740,52;Compra;Rodrigo
+163;2026-02-03;Residencial Ipê;7711;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;569,08;1707,24;Compra;Fernanda
+164;2026-02-03;Residencial Ipê;8220;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;2,0;87,57;175,14;Compra;Carlos
+165;2026-02-04;Galpão Serra;5406;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;64,0;19,42;1242,88;Compra;Rodrigo
+166;2026-02-04;Galpão Serra;5406;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;39,0;14,04;547,56;Compra;Rodrigo
+167;2026-02-04;Galpão Serra;5406;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;27,0;34,94;943,38;Compra;Rodrigo
+168;2026-02-04;Reforma Escola Municipal;8435;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;199,0;17,69;3520,31;Compra;Carlos
+169;2026-02-04;Reforma Escola Municipal;8435;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;1531,0;2,38;3643,78;Compra;Rodrigo
+170;2026-02-04;Residencial Ipê;7171;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;16,0;55,29;884,64;Compra;Fernanda
+171;2026-02-04;Residencial Ipê;7642;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;2,0;593,64;1187,28;Compra;Fernanda
+172;2026-02-04;Residencial Ipê;7642;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;27,0;47,12;1272,24;Compra;Fernanda
+173;2026-02-04;Residencial Ipê;8245;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;19,0;323,33;6143,27;Compra;Carlos
+174;2026-02-05;Galpão Serra;2089;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;27,0;133,43;3602,61;Compra;Carlos
+175;2026-02-05;Galpão Serra;6082;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;98,0;14,8;1450,4;Compra;Fernanda
+176;2026-02-05;Galpão Serra;6082;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;26,0;119,87;3116,62;Compra;Fernanda
+177;2026-02-05;Galpão Serra;8296;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;16,0;90,85;1453,6;Compra;Fernanda
+178;2026-02-05;Galpão Serra;8296;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;8,0;175,04;1400,32;Compra;Rodrigo
+179;2026-02-05;Reforma Escola Municipal;4598;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;14,0;99,16;1388,24;Compra;Fernanda
+180;2026-02-05;Reforma Escola Municipal;4598;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;-4,0;139,34;-557,36;Devolução;Carlos
+181;2026-02-05;Residencial Ipê;4518;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;4,0;144,87;579,48;Compra;Carlos
+182;2026-02-05;Residencial Ipê;4518;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;19,0;99,73;1894,87;Compra;Carlos
+183;2026-02-06;Reforma Escola Municipal;6135;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;118,0;33,4;3941,2;Compra;Fernanda
+184;2026-02-06;Reforma Escola Municipal;6135;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;46,0;120,9;5561,4;Compra;Carlos
+185;2026-02-06;Reforma Escola Municipal;8485;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1836,0;4,18;7674,48;Compra;Rodrigo
+186;2026-02-06;Reforma Escola Municipal;8485;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;-153,0;2,44;-373,32;Devolução;Carlos
+187;2026-02-07;Galpão Serra;7791;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;6,0;234,83;1408,98;Compra;Fernanda
+188;2026-02-07;Galpão Serra;7791;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;4,0;594,85;2379,4;Compra;Fernanda
+189;2026-02-07;Reforma Escola Municipal;8489;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;150,0;25,45;3817,5;Compra;Rodrigo
+190;2026-02-07;Residencial Ipê;8182;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;37,0;39,58;1464,46;Compra;Carlos
+191;2026-02-07;Residencial Ipê;8182;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;838,0;4,06;3402,28;Compra;Carlos
+192;2026-02-07;Residencial Ipê;8209;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;2,0;187,09;374,18;Compra;Fernanda
+193;2026-02-07;Residencial Ipê;8209;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;12,0;340,13;4081,56;Compra;Fernanda
+194;2026-02-07;Residencial Ipê;8209;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;14,0;87,2;1220,8;Compra;Carlos
+195;2026-02-09;Residencial Ipê;5959;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;28,0;118,54;3319,12;Compra;Fernanda
+196;2026-02-09;Residencial Ipê;5959;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;16,0;31,65;506,4;Compra;Carlos
+197;2026-02-09;Residencial Ipê;5959;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;157,0;14,42;2263,94;Compra;Fernanda
+198;2026-02-09;Residencial Ipê;8209;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;167,0;40,24;6720,08;Compra;Fernanda
+199;2026-02-09;Residencial Ipê;8209;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;428,0;2,37;1014,36;Compra;Carlos
+200;2026-02-09;Residencial Ipê;8209;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;2213,0;4,14;9161,82;Compra;Fernanda
+201;2026-02-10;Galpão Serra;2066;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;26,0;139,05;3615,3;Compra;Rodrigo
+202;2026-02-10;Galpão Serra;8413;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;68,0;25,37;1725,16;Compra;Rodrigo
+203;2026-02-10;Galpão Serra;8413;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1680,0;4,27;7173,6;Compra;Rodrigo
+204;2026-02-10;Residencial Ipê;1985;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;11,0;134,4;1478,4;Compra;Fernanda
+205;2026-02-10;Residencial Ipê;1985;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;24,0;133,59;3206,16;Compra;Carlos
+206;2026-02-10;Residencial Ipê;8212;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;184,0;40,21;7398,64;Compra;Rodrigo
+207;2026-02-11;Galpão Serra;5370;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;76,0;34,96;2656,96;Compra;Rodrigo
+208;2026-02-11;Galpão Serra;5370;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;-11,0;54,33;-597,63;Devolução;Fernanda
+209;2026-02-11;Galpão Serra;8310;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1953,0;4,04;7890,12;Compra;Carlos
+210;2026-02-11;Galpão Serra;8310;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;32,0;39,65;1268,8;Compra;Carlos
+211;2026-02-11;Galpão Serra;8310;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;93,0;17,4;1618,2;Compra;Fernanda
+212;2026-02-11;Galpão Serra;8310;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;476,0;2,39;1137,64;Compra;Carlos
+213;2026-02-11;Reforma Escola Municipal;6156;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;50,0;33,43;1671,5;Compra;Carlos
+214;2026-02-11;Reforma Escola Municipal;6156;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;33,0;120,1;3963,3;Compra;Rodrigo
+215;2026-02-11;Reforma Escola Municipal;6156;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;183,0;14,76;2701,08;Compra;Rodrigo
+216;2026-02-12;Galpão Serra;5377;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;31,0;19,38;600,78;Compra;Rodrigo
+217;2026-02-12;Galpão Serra;5377;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;133,0;14,41;1916,53;Compra;Carlos
+218;2026-02-12;Galpão Serra;5377;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;134,0;34,15;4576,1;Compra;Carlos
+219;2026-02-12;Galpão Serra;5377;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;115,0;52,76;6067,4;Compra;Carlos
+220;2026-02-12;Reforma Escola Municipal;6182;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;37,0;31,86;1178,82;Compra;Fernanda
+221;2026-02-12;Reforma Escola Municipal;6182;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;185,0;14,58;2697,3;Compra;Rodrigo
+222;2026-02-12;Residencial Ipê;4498;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;5,25;95,84;503,16;Compra;Fernanda
+223;2026-02-12;Residencial Ipê;5231;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;14,0;20,17;282,38;Compra;Carlos
+224;2026-02-12;Residencial Ipê;5231;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;135,0;35,57;4801,95;Compra;Rodrigo
+225;2026-02-12;Residencial Ipê;5949;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;34,0;33,09;1125,06;Compra;Rodrigo
+226;2026-02-12;Residencial Ipê;5949;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;26,0;122,29;3179,54;Compra;Carlos
+227;2026-02-12;Residencial Ipê;8218;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;143,0;18,02;2576,86;Compra;Carlos
+228;2026-02-12;Residencial Ipê;8218;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;78,0;39,34;3068,52;Compra;Fernanda
+229;2026-02-13;Galpão Serra;8283;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;164,0;18,02;2955,28;Compra;Carlos
+230;2026-02-13;Galpão Serra;8283;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;107,0;39,04;4177,28;Compra;Carlos
+231;2026-02-13;Galpão Serra;8283;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1289,0;4,06;5233,34;Compra;Fernanda
+232;2026-02-13;Galpão Serra;8283;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3953,0;2,4;9487,2;Compra;Fernanda
+233;2026-02-13;Galpão Serra;8382;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;38,0;17,75;674,5;Compra;Rodrigo
+234;2026-02-13;Galpão Serra;8382;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1577,0;4,1;6465,7;Compra;Rodrigo
+235;2026-02-13;Galpão Serra;8382;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;522,0;2,45;1278,9;Compra;Carlos
+236;2026-02-13;Galpão Serra;8382;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;171,0;25,16;4302,36;Compra;Carlos
+237;2026-02-14;Reforma Escola Municipal;6176;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;33,0;31,33;1033,89;Compra;Fernanda
+238;2026-02-14;Reforma Escola Municipal;6176;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;75,0;14,22;1066,5;Compra;Carlos
+239;2026-02-14;Reforma Escola Municipal;6176;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;29,0;118,23;3428,67;Compra;Carlos
+240;2026-02-14;Reforma Escola Municipal;7853;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;8,0;77,55;620,4;Compra;Rodrigo
+241;2026-02-14;Residencial Ipê;7692;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;26,0;47,58;1237,08;Compra;Fernanda
+242;2026-02-14;Residencial Ipê;7692;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;10,0;79,94;799,4;Compra;Fernanda
+243;2026-02-14;Residencial Ipê;7692;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;1,0;586,23;586,23;Compra;Fernanda
+244;2026-02-14;Residencial Ipê;7692;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;11,0;242,33;2665,63;Compra;Fernanda
+245;2026-02-16;Reforma Escola Municipal;7885;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;7,0;45,64;319,48;Compra;Rodrigo
+246;2026-02-16;Reforma Escola Municipal;7885;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;1,0;584,62;584,62;Compra;Carlos
+247;2026-02-16;Reforma Escola Municipal;8461;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;51,0;24,2;1234,2;Compra;Carlos
+248;2026-02-16;Reforma Escola Municipal;8461;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;321,0;4,04;1296,84;Compra;Carlos
+249;2026-02-16;Reforma Escola Municipal;8461;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;59,0;39,23;2314,57;Compra;Rodrigo
+250;2026-02-16;Reforma Escola Municipal;8461;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;49,0;18,19;891,31;Compra;Carlos
+251;2026-02-17;Galpão Serra;6058;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;33,0;32,54;1073,82;Compra;Fernanda
+252;2026-02-17;Reforma Escola Municipal;8319;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;3,0;184,98;554,94;Compra;Rodrigo
+253;2026-02-17;Reforma Escola Municipal;8319;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;22,0;91,94;2022,68;Compra;Fernanda
+254;2026-02-17;Residencial Ipê;5169;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;55,0;14,26;784,3;Compra;Fernanda
+255;2026-02-17;Residencial Ipê;5169;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;99,0;34,6;3425,4;Compra;Fernanda
+256;2026-02-17;Residencial Ipê;5169;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;80,0;19,59;1567,2;Compra;Carlos
+257;2026-02-17;Residencial Ipê;7241;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;81,0;71,1;5759,1;Compra;Carlos
+258;2026-02-17;Residencial Ipê;7241;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;4,0;488,1;1952,4;Compra;Carlos
+259;2026-02-17;Residencial Ipê;7241;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;27,0;53,09;1433,43;Compra;Carlos
+260;2026-02-17;Residencial Ipê;7241;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;95,0;22,75;2161,25;Compra;Rodrigo
+261;2026-02-17;Residencial Ipê;7600;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;2,0;567,85;1135,7;Compra;Carlos
+262;2026-02-18;Residencial Ipê;5943;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;58,0;31,23;1811,34;Compra;Rodrigo
+263;2026-02-18;Residencial Ipê;7212;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;58,0;69,87;4052,46;Compra;Carlos
+264;2026-02-18;Residencial Ipê;7212;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;134,0;22,67;3037,78;Compra;Carlos
+265;2026-02-18;Residencial Ipê;7212;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;5,0;54,64;273,2;Compra;Carlos
+266;2026-02-18;Residencial Ipê;7220;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;6,0;507,95;3047,7;Compra;Rodrigo
+267;2026-02-18;Residencial Ipê;7220;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;105,0;22,55;2367,75;Compra;Carlos
+268;2026-02-18;Residencial Ipê;7220;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;85,0;66,62;5662,7;Compra;Fernanda
+269;2026-02-18;Residencial Ipê;7220;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;17,0;56,33;957,61;Compra;Carlos
+270;2026-02-18;Residencial Ipê;7646;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;3,0;245,85;737,55;Compra;Rodrigo
+271;2026-02-18;Residencial Ipê;7646;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;32,0;47,91;1533,12;Compra;Carlos
+272;2026-02-18;Residencial Ipê;7646;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;5,0;555,4;2777,0;Compra;Fernanda
+273;2026-02-18;Residencial Ipê;8119;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;192,0;38,48;7388,16;Compra;Carlos
+274;2026-02-18;Residencial Ipê;8119;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2470,0;2,31;5705,7;Compra;Rodrigo
+275;2026-02-18;Residencial Ipê;8119;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;45,0;18,49;832,05;Compra;Carlos
+276;2026-02-19;Galpão Serra;7777;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;30,0;46,5;1395,0;Compra;Fernanda
+277;2026-02-19;Residencial Ipê;8204;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;6,0;322,94;1937,64;Compra;Carlos
+278;2026-02-20;Galpão Serra;7318;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;27,0;55,87;1508,49;Compra;Carlos
+279;2026-02-20;Galpão Serra;7318;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;4,0;503,76;2015,04;Compra;Carlos
+280;2026-02-20;Galpão Serra;7318;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;76,0;69,88;5310,88;Compra;Carlos
+281;2026-02-20;Reforma Escola Municipal;8436;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;1250,0;2,45;3062,5;Compra;Fernanda
+282;2026-02-21;Galpão Serra;7781;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;3,0;236,45;709,35;Compra;Fernanda
+283;2026-02-21;Reforma Escola Municipal;8327;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;14,0;91,57;1281,98;Compra;Fernanda
+284;2026-02-21;Reforma Escola Municipal;8327;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;18,0;324,9;5848,2;Compra;Carlos
+285;2026-02-21;Reforma Escola Municipal;8473;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;250,0;4,1;1025,0;Compra;Fernanda
+286;2026-02-21;Reforma Escola Municipal;8473;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;134,0;39,12;5242,08;Compra;Rodrigo
+287;2026-02-21;Residencial Ipê;8238;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;25,0;89,69;2242,25;Compra;Carlos
+288;2026-02-21;Residencial Ipê;8238;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;2,0;321,66;643,32;Compra;Rodrigo
+289;2026-02-23;Reforma Escola Municipal;7391;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;31,0;21,92;679,52;Compra;Carlos
+290;2026-02-23;Reforma Escola Municipal;7860;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;7,0;246,72;1727,04;Compra;Carlos
+291;2026-02-23;Reforma Escola Municipal;7860;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;6,0;586,6;3519,6;Compra;Fernanda
+292;2026-02-23;Reforma Escola Municipal;7860;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;39,0;47,5;1852,5;Compra;Rodrigo
+293;2026-02-23;Reforma Escola Municipal;7860;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;12,0;81,55;978,6;Compra;Carlos
+294;2026-02-24;Galpão Serra;2051;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;28,5;130,41;3716,68;Compra;Carlos
+295;2026-02-24;Galpão Serra;2051;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;30,0;134,44;4033,2;Compra;Fernanda
+296;2026-02-24;Galpão Serra;5375;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;41,0;19,77;810,57;Compra;Fernanda
+297;2026-02-24;Galpão Serra;5375;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;16,0;34,87;557,92;Compra;Rodrigo
+298;2026-02-24;Galpão Serra;7757;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;2,0;567,63;1135,26;Compra;Carlos
+299;2026-02-24;Galpão Serra;7757;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;27,0;46,58;1257,66;Compra;Carlos
+300;2026-02-24;Reforma Escola Municipal;8360;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;13,0;330,08;4291,04;Compra;Fernanda
+301;2026-02-24;Reforma Escola Municipal;8451;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;-13,0;24,74;-321,62;Devolução;Fernanda
+302;2026-02-24;Residencial Ipê;4537;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;30,5;148,41;4526,51;Compra;Carlos
+303;2026-02-24;Residencial Ipê;4537;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;14,0;100,43;1406,02;Compra;Carlos
+304;2026-02-25;Residencial Ipê;8181;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;17,0;326,25;5546,25;Compra;Carlos
+305;2026-02-25;Residencial Ipê;8278;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1276,0;4,16;5308,16;Compra;Fernanda
+306;2026-02-26;Galpão Serra;5325;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;113,0;14,65;1655,45;Compra;Rodrigo
+307;2026-02-26;Galpão Serra;5325;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;74,0;20,04;1482,96;Compra;Carlos
+308;2026-02-26;Galpão Serra;5325;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;40,0;52,7;2108,0;Compra;Rodrigo
+309;2026-02-26;Galpão Serra;5325;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;120,0;36,37;4364,4;Compra;Fernanda
+310;2026-02-26;Galpão Serra;8272;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;6,0;91,96;551,76;Compra;Carlos
+311;2026-02-26;Galpão Serra;8272;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;9,0;176,39;1587,51;Compra;Fernanda
+312;2026-02-26;Residencial Ipê;5972;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;35,0;119,67;4188,45;Compra;Carlos
+313;2026-02-26;Residencial Ipê;5972;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;86,0;32,63;2806,18;Compra;Fernanda
+314;2026-02-26;Residencial Ipê;5972;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;173,0;14,44;2498,12;Compra;Carlos
+315;2026-02-26;Residencial Ipê;8274;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;137,0;18,47;2530,39;Compra;Carlos
+316;2026-02-26;Residencial Ipê;8274;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2055,0;2,38;4890,9;Compra;Rodrigo
+317;2026-02-27;Reforma Escola Municipal;6092;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;30,0;15,02;450,6;Compra;Rodrigo
+318;2026-02-27;Reforma Escola Municipal;8480;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;118,0;40,0;4720,0;Compra;Carlos
+319;2026-02-27;Reforma Escola Municipal;8480;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3506,0;2,35;8239,1;Compra;Carlos
+320;2026-02-27;Residencial Ipê;5992;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;198,0;14,56;2882,88;Compra;Fernanda
+321;2026-02-27;Residencial Ipê;5992;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;69,0;31,4;2166,6;Compra;Carlos
+322;2026-02-27;Residencial Ipê;5992;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;53,0;115,9;6142,7;Compra;Carlos
+323;2026-02-28;Galpão Serra;6006;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;49,0;117,41;5753,09;Compra;Carlos
+324;2026-02-28;Galpão Serra;6006;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;89,0;14,34;1276,26;Compra;Carlos
+325;2026-02-28;Reforma Escola Municipal;6117;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;114,0;15,17;1729,38;Compra;Rodrigo
+326;2026-02-28;Reforma Escola Municipal;6117;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;48,0;117,7;5649,6;Compra;Fernanda
+327;2026-02-28;Residencial Ipê;4525;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;5,0;147,76;738,8;Compra;Fernanda
+328;2026-02-28;Residencial Ipê;4525;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;11,0;101,13;1112,43;Compra;Carlos
+329;2026-02-28;Residencial Ipê;5964;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;13,0;118,26;1537,38;Compra;Rodrigo
+330;2026-02-28;Residencial Ipê;5964;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;32,0;31,52;1008,64;Compra;Rodrigo
+331;2026-02-28;Residencial Ipê;5964;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;153,0;14,98;2291,94;Compra;Rodrigo
+332;2026-02-28;Residencial Ipê;7238;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;6,0;52,75;316,5;Compra;Carlos
+333;2026-02-28;Residencial Ipê;7238;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;21,0;69,08;1450,68;Compra;Carlos
+334;2026-03-02;Galpão Serra;6048;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;17,0;121,78;2070,26;Compra;Fernanda
+335;2026-03-02;Reforma Escola Municipal;5470;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;147,0;14,27;2097,69;Compra;Carlos
+336;2026-03-02;Reforma Escola Municipal;8419;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;96,0;38,7;3715,2;Compra;Rodrigo
+337;2026-03-03;Galpão Serra;8269;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;5,0;334,62;1673,1;Compra;Fernanda
+338;2026-03-03;Residencial Ipê;5208;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;15,0;20,35;305,25;Compra;Rodrigo
+339;2026-03-04;Galpão Serra;7800;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;6,0;247,97;1487,82;Compra;Carlos
+340;2026-03-04;Galpão Serra;8312;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;57,0;17,58;1002,06;Compra;Carlos
+341;2026-03-04;Galpão Serra;8312;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;-270,0;4,16;-1123,2;Devolução;Fernanda
+342;2026-03-05;Galpão Serra;4583;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;13,5;101,27;1367,14;Compra;Rodrigo
+343;2026-03-05;Galpão Serra;4583;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;21,0;147,3;3093,3;Compra;Carlos
+344;2026-03-05;Galpão Serra;6042;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;-2,0;117,63;-235,26;Devolução;Rodrigo
+345;2026-03-05;Galpão Serra;6042;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;40,0;14,75;590,0;Compra;Carlos
+346;2026-03-05;Galpão Serra;6042;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;41,0;32,53;1333,73;Compra;Carlos
+347;2026-03-05;Galpão Serra;6044;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;55,0;14,92;820,6;Compra;Rodrigo
+348;2026-03-05;Galpão Serra;6044;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;108,0;33,49;3616,92;Compra;Rodrigo
+349;2026-03-05;Reforma Escola Municipal;8333;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;17,0;322,97;5490,49;Compra;Fernanda
+350;2026-03-05;Reforma Escola Municipal;8333;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;4,0;187,57;750,28;Compra;Fernanda
+351;2026-03-05;Reforma Escola Municipal;8333;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;5,0;90,97;454,85;Compra;Rodrigo
+352;2026-03-05;Residencial Ipê;7166;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;16,0;54,44;871,04;Compra;Rodrigo
+353;2026-03-05;Residencial Ipê;7166;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;89,0;22,76;2025,64;Compra;Rodrigo
+354;2026-03-06;Galpão Serra;7269;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;3,0;55,78;167,34;Compra;Fernanda
+355;2026-03-06;Galpão Serra;7269;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;15,0;22,0;330,0;Compra;Rodrigo
+356;2026-03-06;Reforma Escola Municipal;5467;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;49,0;19,58;959,42;Compra;Fernanda
+357;2026-03-06;Reforma Escola Municipal;5467;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;30,0;51,56;1546,8;Compra;Rodrigo
+358;2026-03-06;Reforma Escola Municipal;5467;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;109,0;34,79;3792,11;Compra;Fernanda
+359;2026-03-07;Galpão Serra;2096;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;19,5;138,12;2693,34;Compra;Fernanda
+360;2026-03-07;Galpão Serra;2096;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;3,0;128,14;384,42;Compra;Fernanda
+361;2026-03-07;Galpão Serra;5409;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;92,0;13,94;1282,48;Compra;Carlos
+362;2026-03-07;Galpão Serra;7313;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;25,0;55,41;1385,25;Compra;Carlos
+363;2026-03-07;Galpão Serra;7313;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;6,0;498,86;2993,16;Compra;Fernanda
+364;2026-03-07;Reforma Escola Municipal;4604;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;8,0;100,82;806,56;Compra;Carlos
+365;2026-03-07;Reforma Escola Municipal;4604;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;16,0;145,2;2323,2;Compra;Fernanda
+366;2026-03-07;Reforma Escola Municipal;7383;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;21,0;56,33;1182,93;Compra;Rodrigo
+367;2026-03-07;Reforma Escola Municipal;7383;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;2,0;507,24;1014,48;Compra;Carlos
+368;2026-03-07;Reforma Escola Municipal;7383;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;104,0;69,85;7264,4;Compra;Carlos
+369;2026-03-07;Reforma Escola Municipal;7383;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;148,0;22,72;3362,56;Compra;Rodrigo
+370;2026-03-07;Residencial Ipê;5974;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;82,0;14,66;1202,12;Compra;Carlos
+371;2026-03-07;Residencial Ipê;7665;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;3,0;81,69;245,07;Compra;Carlos
+372;2026-03-07;Residencial Ipê;7665;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;16,0;45,87;733,92;Compra;Rodrigo
+373;2026-03-07;Residencial Ipê;7665;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;8,0;241,49;1931,92;Compra;Fernanda
+374;2026-03-07;Residencial Ipê;7665;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;6,0;592,99;3557,94;Compra;Fernanda
+375;2026-03-09;Galpão Serra;5418;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;108,0;14,12;1524,96;Compra;Carlos
+376;2026-03-09;Galpão Serra;7295;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;1,0;482,27;482,27;Compra;Carlos
+377;2026-03-09;Reforma Escola Municipal;4599;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;3,25;146,01;474,53;Compra;Fernanda
+378;2026-03-09;Reforma Escola Municipal;4599;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;21,0;96,34;2023,14;Compra;Rodrigo
+379;2026-03-09;Reforma Escola Municipal;5476;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;49,0;19,83;971,67;Compra;Rodrigo
+380;2026-03-09;Reforma Escola Municipal;5476;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;13,0;14,37;186,81;Compra;Rodrigo
+381;2026-03-09;Reforma Escola Municipal;5476;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;132,0;54,67;7216,44;Compra;Rodrigo
+382;2026-03-09;Reforma Escola Municipal;5476;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;36,0;34,95;1258,2;Compra;Rodrigo
+383;2026-03-09;Residencial Ipê;8167;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;164,0;25,54;4188,56;Compra;Fernanda
+384;2026-03-09;Residencial Ipê;8167;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;121,0;38,9;4706,9;Compra;Rodrigo
+385;2026-03-10;Galpão Serra;4590;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;18,0;148,59;2674,62;Compra;Carlos
+386;2026-03-10;Galpão Serra;6081;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;118,0;33,17;3914,06;Compra;Fernanda
+387;2026-03-10;Galpão Serra;6081;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;117,0;15,12;1769,04;Compra;Rodrigo
+388;2026-03-10;Galpão Serra;6081;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;55,0;117,61;6468,55;Compra;Fernanda
+389;2026-03-10;Galpão Serra;8324;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;166,0;40,12;6659,92;Compra;Rodrigo
+390;2026-03-10;Galpão Serra;8324;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;24,0;24,9;597,6;Compra;Fernanda
+391;2026-03-10;Residencial Ipê;7149;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;11,0;54,67;601,37;Compra;Carlos
+392;2026-03-10;Residencial Ipê;7149;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;6,0;481,17;2887,02;Compra;Fernanda
+393;2026-03-10;Residencial Ipê;7149;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;135,0;70,62;9533,7;Compra;Carlos
+394;2026-03-10;Residencial Ipê;7149;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;134,0;21,9;2934,6;Compra;Fernanda
+395;2026-03-10;Residencial Ipê;8161;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;11,0;18,27;200,97;Compra;Carlos
+396;2026-03-10;Residencial Ipê;8161;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;93,0;24,22;2252,46;Compra;Carlos
+397;2026-03-10;Residencial Ipê;8161;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;1421,0;2,45;3481,45;Compra;Fernanda
+398;2026-03-10;Residencial Ipê;8194;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;3,0;89,97;269,91;Compra;Rodrigo
+399;2026-03-11;Residencial Ipê;5177;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;33,0;35,5;1171,5;Compra;Fernanda
+400;2026-03-11;Residencial Ipê;7249;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;8,0;55,0;440,0;Compra;Carlos
+401;2026-03-11;Residencial Ipê;7249;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;66,0;69,73;4602,18;Compra;Rodrigo
+402;2026-03-11;Residencial Ipê;7249;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;87,0;22,85;1987,95;Compra;Rodrigo
+403;2026-03-11;Residencial Ipê;8169;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;55,0;38,4;2112,0;Compra;Fernanda
+404;2026-03-12;Galpão Serra;5351;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;-2,0;34,27;-68,54;Devolução;Fernanda
+405;2026-03-12;Galpão Serra;5351;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;5,0;19,35;96,75;Compra;Carlos
+406;2026-03-12;Galpão Serra;6086;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;22,0;122,93;2704,46;Compra;Fernanda
+407;2026-03-12;Galpão Serra;7350;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;64,0;70,05;4483,2;Compra;Fernanda
+408;2026-03-12;Galpão Serra;7723;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;-1,0;594,56;-594,56;Devolução;Carlos
+409;2026-03-12;Galpão Serra;7723;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;6,0;239,86;1439,16;Compra;Fernanda
+410;2026-03-12;Galpão Serra;7723;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;11,0;79,2;871,2;Compra;Fernanda
+411;2026-03-13;Galpão Serra;2065;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;18,0;130,15;2342,7;Compra;Fernanda
+412;2026-03-13;Galpão Serra;2065;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;15,0;141,05;2115,75;Compra;Carlos
+413;2026-03-13;Residencial Ipê;5212;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;74,0;14,47;1070,78;Compra;Rodrigo
+414;2026-03-13;Residencial Ipê;5212;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;127,0;52,37;6650,99;Compra;Rodrigo
+415;2026-03-13;Residencial Ipê;5212;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;38,0;20,32;772,16;Compra;Rodrigo
+416;2026-03-13;Residencial Ipê;8279;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;118,0;17,61;2077,98;Compra;Carlos
+417;2026-03-13;Residencial Ipê;8279;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;1057,0;2,32;2452,24;Compra;Rodrigo
+418;2026-03-13;Residencial Ipê;8279;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;110,0;24,25;2667,5;Compra;Fernanda
+419;2026-03-13;Residencial Ipê;8279;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;151,0;39,15;5911,65;Compra;Rodrigo
+420;2026-03-14;Galpão Serra;2086;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;4,0;139,0;556,0;Compra;Carlos
+421;2026-03-14;Galpão Serra;5416;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;147,0;14,54;2137,38;Compra;Rodrigo
+422;2026-03-14;Galpão Serra;7730;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;8,0;81,8;654,4;Compra;Rodrigo
+423;2026-03-14;Reforma Escola Municipal;7415;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;11,0;21,6;237,6;Compra;Fernanda
+424;2026-03-14;Reforma Escola Municipal;7415;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;70,0;71,09;4976,3;Compra;Fernanda
+425;2026-03-14;Reforma Escola Municipal;7867;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;16,0;47,81;764,96;Compra;Fernanda
+426;2026-03-14;Reforma Escola Municipal;7867;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;1,0;248,71;248,71;Compra;Carlos
+427;2026-03-14;Residencial Ipê;5919;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;62,0;33,11;2052,82;Compra;Carlos
+428;2026-03-16;Galpão Serra;5330;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;20,0;34,67;693,4;Compra;Rodrigo
+429;2026-03-16;Galpão Serra;5330;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;13,0;53,25;692,25;Compra;Carlos
+430;2026-03-16;Galpão Serra;5330;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;18,0;19,33;347,94;Compra;Fernanda
+431;2026-03-16;Reforma Escola Municipal;8324;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;12,0;88,74;1064,88;Compra;Fernanda
+432;2026-03-16;Reforma Escola Municipal;8324;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;8,0;345,55;2764,4;Compra;Carlos
+433;2026-03-16;Residencial Ipê;7689;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;6,0;246,96;1481,76;Compra;Rodrigo
+434;2026-03-17;Galpão Serra;5356;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;66,0;54,21;3577,86;Compra;Rodrigo
+435;2026-03-17;Galpão Serra;5356;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;74,0;20,14;1490,36;Compra;Fernanda
+436;2026-03-17;Galpão Serra;5356;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;105,0;14,17;1487,85;Compra;Fernanda
+437;2026-03-17;Residencial Ipê;4507;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;18,0;139,78;2516,04;Compra;Rodrigo
+438;2026-03-17;Residencial Ipê;4507;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;8,0;97,12;776,96;Compra;Fernanda
+439;2026-03-17;Residencial Ipê;5275;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;40,0;14,15;566,0;Compra;Rodrigo
+440;2026-03-17;Residencial Ipê;7189;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;3,0;483,22;1449,66;Compra;Carlos
+441;2026-03-17;Residencial Ipê;8249;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;129,0;25,25;3257,25;Compra;Fernanda
+442;2026-03-17;Residencial Ipê;8249;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;857,0;2,45;2099,65;Compra;Rodrigo
+443;2026-03-17;Residencial Ipê;8249;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;12,0;18,28;219,36;Compra;Fernanda
+444;2026-03-18;Galpão Serra;7820;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;3,0;81,29;243,87;Compra;Rodrigo
+445;2026-03-19;Galpão Serra;7274;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;-1,0;507,55;-507,55;Devolução;Fernanda
+446;2026-03-19;Galpão Serra;8349;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2292,0;2,34;5363,28;Compra;Carlos
+447;2026-03-19;Galpão Serra;8349;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;16,0;17,88;286,08;Compra;Fernanda
+448;2026-03-19;Galpão Serra;8349;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;41,0;40,6;1664,6;Compra;Carlos
+449;2026-03-19;Galpão Serra;8349;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;2063,0;4,11;8478,93;Compra;Rodrigo
+450;2026-03-19;Reforma Escola Municipal;2116;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;28,0;141,41;3959,48;Compra;Rodrigo
+451;2026-03-19;Reforma Escola Municipal;2116;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;29,0;126,25;3661,25;Compra;Rodrigo
+452;2026-03-19;Reforma Escola Municipal;6137;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;125,0;14,41;1801,25;Compra;Fernanda
+453;2026-03-19;Reforma Escola Municipal;8502;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;895,0;2,42;2165,9;Compra;Rodrigo
+454;2026-03-19;Reforma Escola Municipal;8502;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;887,0;4,22;3743,14;Compra;Fernanda
+455;2026-03-19;Reforma Escola Municipal;8502;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;160,0;18,08;2892,8;Compra;Fernanda
+456;2026-03-19;Reforma Escola Municipal;8502;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;148,0;40,52;5996,96;Compra;Carlos
+457;2026-03-20;Galpão Serra;5312;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;124,0;35,79;4437,96;Compra;Carlos
+458;2026-03-20;Galpão Serra;5312;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;61,0;19,82;1209,02;Compra;Rodrigo
+459;2026-03-20;Galpão Serra;5312;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;14,0;52,44;734,16;Compra;Fernanda
+460;2026-03-21;Galpão Serra;6028;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;40,0;119,84;4793,6;Compra;Fernanda
+461;2026-03-21;Galpão Serra;6028;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;177,0;15,15;2681,55;Compra;Fernanda
+462;2026-03-21;Galpão Serra;6028;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;62,0;31,53;1954,86;Compra;Carlos
+463;2026-03-21;Galpão Serra;6039;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;-23,0;31,79;-731,17;Devolução;Carlos
+464;2026-03-21;Galpão Serra;6039;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;148,0;14,71;2177,08;Compra;Fernanda
+465;2026-03-21;Galpão Serra;7327;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;140,0;22,53;3154,2;Compra;Fernanda
+466;2026-03-21;Galpão Serra;7327;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;21,0;53,63;1126,23;Compra;Fernanda
+467;2026-03-21;Galpão Serra;7831;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;5,0;248,98;1244,9;Compra;Carlos
+468;2026-03-21;Galpão Serra;7831;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;569,06;1707,18;Compra;Fernanda
+469;2026-03-21;Reforma Escola Municipal;6183;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;91,0;32,03;2914,73;Compra;Fernanda
+470;2026-03-21;Reforma Escola Municipal;7416;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;64,0;22,44;1436,16;Compra;Fernanda
+471;2026-03-21;Reforma Escola Municipal;8364;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;5,0;178,21;891,05;Compra;Carlos
+472;2026-03-21;Reforma Escola Municipal;8364;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;15,0;332,4;4986,0;Compra;Rodrigo
+473;2026-03-21;Reforma Escola Municipal;8364;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;8,0;91,77;734,16;Compra;Fernanda
+474;2026-03-21;Residencial Ipê;1999;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;15,5;135,31;2097,3;Compra;Rodrigo
+475;2026-03-21;Residencial Ipê;4495;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;22,0;149,32;3285,04;Compra;Fernanda
+476;2026-03-21;Residencial Ipê;4495;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;27,0;101,32;2735,64;Compra;Fernanda
+477;2026-03-21;Residencial Ipê;5199;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;18,0;20,27;364,86;Compra;Carlos
+478;2026-03-21;Residencial Ipê;5199;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;85,0;34,77;2955,45;Compra;Fernanda
+479;2026-03-21;Residencial Ipê;5199;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;93,0;14,17;1317,81;Compra;Carlos
+480;2026-03-21;Residencial Ipê;5199;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;42,0;52,29;2196,18;Compra;Rodrigo
+481;2026-03-21;Residencial Ipê;7198;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;120,0;22,69;2722,8;Compra;Fernanda
+482;2026-03-21;Residencial Ipê;8116;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;37,5;520,72;19527,0;Compra;Fernanda
+483;2026-03-23;Reforma Escola Municipal;6154;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;23,0;32,25;741,75;Compra;Fernanda
+484;2026-03-23;Reforma Escola Municipal;6154;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;56,0;14,63;819,28;Compra;Rodrigo
+485;2026-03-23;Reforma Escola Municipal;6154;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;36,0;123,32;4439,52;Compra;Fernanda
+486;2026-03-23;Reforma Escola Municipal;7371;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;16,0;21,84;349,44;Compra;Rodrigo
+487;2026-03-23;Reforma Escola Municipal;7371;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;23,0;55,16;1268,68;Compra;Rodrigo
+488;2026-03-23;Residencial Ipê;5255;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;138,0;55,09;7602,42;Compra;Fernanda
+489;2026-03-23;Residencial Ipê;5255;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;143,0;35,17;5029,31;Compra;Fernanda
+490;2026-03-23;Residencial Ipê;5255;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;45,0;14,69;661,05;Compra;Carlos
+491;2026-03-23;Residencial Ipê;5268;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;108,0;55,06;5946,48;Compra;Rodrigo
+492;2026-03-23;Residencial Ipê;5268;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;32,0;19,39;620,48;Compra;Rodrigo
+493;2026-03-23;Residencial Ipê;5268;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;124,0;14,13;1752,12;Compra;Fernanda
+494;2026-03-24;Reforma Escola Municipal;8340;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;15,0;338,43;5076,45;Compra;Fernanda
+495;2026-03-24;Reforma Escola Municipal;8340;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;10,0;179,8;1798,0;Compra;Fernanda
+496;2026-03-24;Residencial Ipê;7250;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;77,0;21,54;1658,58;Compra;Fernanda
+497;2026-03-24;Residencial Ipê;7250;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;20,0;55,26;1105,2;Compra;Carlos
+498;2026-03-24;Residencial Ipê;7250;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;3,0;512,75;1538,25;Compra;Fernanda
+499;2026-03-24;Residencial Ipê;7250;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;26,0;70,23;1825,98;Compra;Carlos
+500;2026-03-25;Galpão Serra;8336;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;43,0;38,58;1658,94;Compra;Fernanda
+501;2026-03-25;Galpão Serra;8336;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2026,0;2,42;4902,92;Compra;Carlos
+502;2026-03-25;Reforma Escola Municipal;8467;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1088,0;4,29;4667,52;Compra;Fernanda
+503;2026-03-25;Reforma Escola Municipal;8467;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;16,0;25,5;408,0;Compra;Fernanda
+504;2026-03-25;Residencial Ipê;4511;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;30,0;102,89;3086,7;Compra;Fernanda
+505;2026-03-25;Residencial Ipê;8150;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1309,0;4,06;5314,54;Compra;Carlos
+506;2026-03-25;Residencial Ipê;8150;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;197,0;24,37;4800,89;Compra;Carlos
+507;2026-03-26;Galpão Serra;6091;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;-22,0;14,5;-319,0;Devolução;Carlos
+508;2026-03-26;Galpão Serra;6091;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;23,0;118,21;2718,83;Compra;Rodrigo
+509;2026-03-26;Galpão Serra;6091;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;12,0;32,07;384,84;Compra;Carlos
+510;2026-03-26;Residencial Ipê;5190;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;143,0;53,67;7674,81;Compra;Rodrigo
+511;2026-03-26;Residencial Ipê;5190;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;104,0;34,56;3594,24;Compra;Rodrigo
+512;2026-03-26;Residencial Ipê;7585;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;10,0;244,9;2449,0;Compra;Rodrigo
+513;2026-03-26;Residencial Ipê;7585;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;6,0;593,96;3563,76;Compra;Rodrigo
+514;2026-03-26;Residencial Ipê;7585;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;5,0;81,36;406,8;Compra;Fernanda
+515;2026-03-27;Galpão Serra;8256;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;20,0;89,72;1794,4;Compra;Rodrigo
+516;2026-03-27;Galpão Serra;8256;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;8,0;325,01;2600,08;Compra;Rodrigo
+517;2026-03-27;Galpão Serra;8256;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;2,0;188,0;376,0;Compra;Rodrigo
+518;2026-03-27;Galpão Serra;8288;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;8,0;336,64;2693,12;Compra;Carlos
+519;2026-03-27;Galpão Serra;8402;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;129,0;17,88;2306,52;Compra;Carlos
+520;2026-03-27;Galpão Serra;8402;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1647,0;4,09;6736,23;Compra;Rodrigo
+521;2026-03-27;Galpão Serra;8402;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;92,0;40,15;3693,8;Compra;Rodrigo
+522;2026-03-27;Galpão Serra;8402;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;98,0;25,45;2494,1;Compra;Fernanda
+523;2026-03-27;Reforma Escola Municipal;8496;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;27,0;25,16;679,32;Compra;Rodrigo
+524;2026-03-27;Reforma Escola Municipal;8496;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;423,0;4,23;1789,29;Compra;Fernanda
+525;2026-03-27;Residencial Ipê;5301;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;36,0;14,16;509,76;Compra;Rodrigo
+526;2026-03-27;Residencial Ipê;5301;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;64,0;19,81;1267,84;Compra;Fernanda
+527;2026-03-27;Residencial Ipê;5301;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;61,0;52,41;3197,01;Compra;Rodrigo
+528;2026-03-27;Residencial Ipê;5301;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;126,0;36,08;4546,08;Compra;Fernanda
+529;2026-03-27;Residencial Ipê;7654;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;7,0;79,82;558,74;Compra;Rodrigo
+530;2026-03-27;Residencial Ipê;8235;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;7,0;185,04;1295,28;Compra;Rodrigo
+531;2026-03-27;Residencial Ipê;8235;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;3,0;324,98;974,94;Compra;Carlos
+532;2026-03-28;Galpão Serra;4544;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;30,25;145,57;4403,49;Compra;Rodrigo
+533;2026-03-28;Galpão Serra;5339;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;25,0;20,16;504,0;Compra;Rodrigo
+534;2026-03-28;Galpão Serra;5339;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;117,0;52,44;6135,48;Compra;Carlos
+535;2026-03-28;Galpão Serra;5339;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;66,0;14,26;941,16;Compra;Fernanda
+536;2026-03-28;Galpão Serra;5339;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;73,0;34,63;2527,99;Compra;Carlos
+537;2026-03-28;Galpão Serra;7737;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;30,0;46,57;1397,1;Compra;Carlos
+538;2026-03-28;Galpão Serra;7737;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;9,0;234,79;2113,11;Compra;Fernanda
+539;2026-03-28;Galpão Serra;7737;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;10,0;78,69;786,9;Compra;Fernanda
+540;2026-03-28;Reforma Escola Municipal;2109;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;-6,0;128,53;-771,18;Devolução;Carlos
+541;2026-03-28;Residencial Ipê;1963;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;8,0;138,18;1105,44;Compra;Rodrigo
+542;2026-03-28;Residencial Ipê;1963;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;24,25;127,77;3098,42;Compra;Rodrigo
+543;2026-03-28;Residencial Ipê;7227;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;44,0;69,02;3036,88;Compra;Carlos
+544;2026-03-28;Residencial Ipê;7227;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;25,0;53,1;1327,5;Compra;Rodrigo
+545;2026-03-28;Residencial Ipê;8229;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;8,0;91,79;734,32;Compra;Rodrigo
+546;2026-03-28;Residencial Ipê;8229;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;9,0;335,46;3019,14;Compra;Carlos
+547;2026-03-30;Galpão Serra;6015;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;51,0;123,5;6298,5;Compra;Fernanda
+548;2026-03-30;Galpão Serra;6015;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;136,0;15,02;2042,72;Compra;Carlos
+549;2026-03-30;Reforma Escola Municipal;5485;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;86,0;54,99;4729,14;Compra;Rodrigo
+550;2026-03-30;Residencial Ipê;2003;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;28,0;134,6;3768,8;Compra;Fernanda
+551;2026-03-30;Residencial Ipê;2003;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;4,5;137,77;619,97;Compra;Rodrigo
+552;2026-03-30;Residencial Ipê;5300;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;127,0;35,82;4549,14;Compra;Rodrigo
+553;2026-03-30;Residencial Ipê;5300;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;118,0;54,25;6401,5;Compra;Fernanda
+554;2026-03-30;Residencial Ipê;8124;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;185,0;24,66;4562,1;Compra;Rodrigo
+555;2026-03-30;Residencial Ipê;8124;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;168,0;38,78;6515,04;Compra;Rodrigo
+556;2026-03-30;Residencial Ipê;8124;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1078,0;4,24;4570,72;Compra;Rodrigo
+557;2026-03-30;Residencial Ipê;8124;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2576,0;2,35;6053,6;Compra;Fernanda
+558;2026-03-31;Galpão Serra;4580;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;23,0;102,36;2354,28;Compra;Carlos
+559;2026-03-31;Galpão Serra;4580;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;25,0;141,21;3530,25;Compra;Fernanda
+560;2026-04-01;Galpão Serra;5323;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;40,0;19,71;788,4;Compra;Fernanda
+561;2026-04-01;Galpão Serra;5323;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;138,0;54,94;7581,72;Compra;Rodrigo
+562;2026-04-01;Galpão Serra;5323;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;66,0;14,17;935,22;Compra;Rodrigo
+563;2026-04-01;Galpão Serra;5323;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;115,0;35,43;4074,45;Compra;Carlos
+564;2026-04-01;Galpão Serra;8317;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;790,0;4,27;3373,3;Compra;Carlos
+565;2026-04-01;Reforma Escola Municipal;7861;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;13,0;46,02;598,26;Compra;Carlos
+566;2026-04-01;Reforma Escola Municipal;7861;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;562,71;1688,13;Compra;Fernanda
+567;2026-04-01;Reforma Escola Municipal;7861;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;7,0;79,2;554,4;Compra;Rodrigo
+568;2026-04-01;Reforma Escola Municipal;8507;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;12,0;18,31;219,72;Compra;Carlos
+569;2026-04-01;Reforma Escola Municipal;8507;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;25,0;25,84;646,0;Compra;Fernanda
+570;2026-04-01;Reforma Escola Municipal;8507;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;644,0;4,05;2608,2;Compra;Fernanda
+571;2026-04-01;Reforma Escola Municipal;8507;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2695,0;2,38;6414,1;Compra;Carlos
+572;2026-04-01;Residencial Ipê;8208;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;84,0;18,03;1514,52;Compra;Carlos
+573;2026-04-02;Galpão Serra;5347;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;74,0;19,32;1429,68;Compra;Fernanda
+574;2026-04-02;Galpão Serra;5347;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;147,0;14,27;2097,69;Compra;Rodrigo
+575;2026-04-02;Galpão Serra;8129;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;33,25;514,97;17122,75;Compra;Rodrigo
+576;2026-04-02;Galpão Serra;8356;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;53,0;18,16;962,48;Compra;Fernanda
+577;2026-04-02;Galpão Serra;8356;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;2087,0;4,18;8723,66;Compra;Rodrigo
+578;2026-04-02;Residencial Ipê;8267;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;157,0;24,34;3821,38;Compra;Carlos
+579;2026-04-02;Residencial Ipê;8267;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;83,0;17,92;1487,36;Compra;Carlos
+580;2026-04-03;Galpão Serra;2078;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;17,0;132,74;2256,58;Compra;Rodrigo
+581;2026-04-03;Galpão Serra;7775;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;4,0;595,98;2383,92;Compra;Fernanda
+582;2026-04-03;Galpão Serra;7775;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;12,0;238,0;2856,0;Compra;Carlos
+583;2026-04-03;Galpão Serra;7775;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;9,0;79,97;719,73;Compra;Carlos
+584;2026-04-03;Reforma Escola Municipal;2111;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;30,5;132,03;4026,91;Compra;Carlos
+585;2026-04-03;Reforma Escola Municipal;2111;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;11,0;133,57;1469,27;Compra;Rodrigo
+586;2026-04-03;Reforma Escola Municipal;7873;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;23,0;46,66;1073,18;Compra;Rodrigo
+587;2026-04-03;Reforma Escola Municipal;7873;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;4,0;564,51;2258,04;Compra;Carlos
+588;2026-04-03;Residencial Ipê;7715;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;10,0;245,65;2456,5;Compra;Fernanda
+589;2026-04-03;Residencial Ipê;7715;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;4,0;45,89;183,56;Compra;Fernanda
+590;2026-04-04;Galpão Serra;4574;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;5,0;101,84;509,2;Compra;Carlos
+591;2026-04-04;Galpão Serra;4574;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;16,0;147,33;2357,28;Compra;Rodrigo
+592;2026-04-04;Galpão Serra;5381;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;13,0;34,5;448,5;Compra;Carlos
+593;2026-04-04;Galpão Serra;5381;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;46,0;14,72;677,12;Compra;Carlos
+594;2026-04-04;Galpão Serra;5381;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;121,0;54,95;6648,95;Compra;Carlos
+595;2026-04-04;Galpão Serra;8128;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;26,0;518,2;13473,2;Compra;Carlos
+596;2026-04-04;Reforma Escola Municipal;5434;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;102,0;52,61;5366,22;Compra;Carlos
+597;2026-04-04;Residencial Ipê;5938;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;55,0;32,87;1807,85;Compra;Rodrigo
+598;2026-04-04;Residencial Ipê;7713;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;9,0;247,33;2225,97;Compra;Fernanda
+599;2026-04-04;Residencial Ipê;7713;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;26,0;47,78;1242,28;Compra;Carlos
+600;2026-04-04;Residencial Ipê;8197;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;73,0;17,63;1286,99;Compra;Carlos
+601;2026-04-04;Residencial Ipê;8197;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;18,0;40,65;731,7;Compra;Rodrigo
+602;2026-04-04;Residencial Ipê;8197;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;114,0;25,74;2934,36;Compra;Carlos
+603;2026-04-04;Residencial Ipê;8197;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3240,0;2,44;7905,6;Compra;Carlos
+604;2026-04-04;Residencial Ipê;8240;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;1831,0;2,44;4467,64;Compra;Fernanda
+605;2026-04-06;Galpão Serra;7358;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;129,0;21,93;2828,97;Compra;Rodrigo
+606;2026-04-06;Galpão Serra;7358;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;21,0;54,23;1138,83;Compra;Rodrigo
+607;2026-04-06;Galpão Serra;7358;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;132,0;68,3;9015,6;Compra;Carlos
+608;2026-04-06;Reforma Escola Municipal;2135;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;22,25;141,52;3148,82;Compra;Carlos
+609;2026-04-06;Reforma Escola Municipal;2135;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;21,0;134,7;2828,7;Compra;Rodrigo
+610;2026-04-06;Residencial Ipê;1978;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;22,0;141,46;3112,12;Compra;Rodrigo
+611;2026-04-07;Residencial Ipê;2004;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;30,0;135,17;4055,1;Compra;Rodrigo
+612;2026-04-07;Residencial Ipê;2004;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;30,0;132,94;3988,2;Compra;Rodrigo
+613;2026-04-07;Residencial Ipê;4500;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;22,0;100,08;2201,76;Compra;Fernanda
+614;2026-04-07;Residencial Ipê;5232;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;6,0;20,57;123,42;Compra;Carlos
+615;2026-04-07;Residencial Ipê;5232;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;77,0;35,3;2718,1;Compra;Carlos
+616;2026-04-08;Residencial Ipê;2022;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;26,0;138,06;3589,56;Compra;Carlos
+617;2026-04-08;Residencial Ipê;2022;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;27,0;135,31;3653,37;Compra;Rodrigo
+618;2026-04-09;Galpão Serra;5374;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;107,0;55,18;5904,26;Compra;Carlos
+619;2026-04-09;Galpão Serra;5374;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;135,0;36,36;4908,6;Compra;Rodrigo
+620;2026-04-09;Galpão Serra;8407;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;169,0;24,83;4196,27;Compra;Carlos
+621;2026-04-09;Galpão Serra;8407;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;1471,0;2,36;3471,56;Compra;Carlos
+622;2026-04-09;Residencial Ipê;5283;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;77,0;14,87;1144,99;Compra;Fernanda
+623;2026-04-09;Residencial Ipê;5283;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;49,0;19,68;964,32;Compra;Rodrigo
+624;2026-04-10;Galpão Serra;2069;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;9,0;135,72;1221,48;Compra;Rodrigo
+625;2026-04-10;Galpão Serra;2069;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;11,0;132,74;1460,14;Compra;Fernanda
+626;2026-04-10;Reforma Escola Municipal;8342;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;20,0;189,3;3786,0;Compra;Carlos
+627;2026-04-10;Reforma Escola Municipal;8448;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;-33,0;18,56;-612,48;Devolução;Rodrigo
+628;2026-04-10;Reforma Escola Municipal;8448;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;793,0;4,33;3433,69;Compra;Rodrigo
+629;2026-04-10;Residencial Ipê;5981;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;46,0;32,93;1514,78;Compra;Rodrigo
+630;2026-04-10;Residencial Ipê;5981;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;179,0;14,72;2634,88;Compra;Carlos
+631;2026-04-11;Galpão Serra;2102;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;9,25;129,39;1196,86;Compra;Rodrigo
+632;2026-04-11;Galpão Serra;2102;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;6,5;142,02;923,13;Compra;Fernanda
+633;2026-04-11;Galpão Serra;7751;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;21,0;46,79;982,59;Compra;Fernanda
+634;2026-04-11;Galpão Serra;8297;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;25,0;92,39;2309,75;Compra;Fernanda
+635;2026-04-11;Galpão Serra;8297;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;15,0;333,08;4996,2;Compra;Carlos
+636;2026-04-11;Galpão Serra;8297;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;19,0;181,16;3442,04;Compra;Carlos
+637;2026-04-11;Reforma Escola Municipal;5446;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;80,0;54,46;4356,8;Compra;Carlos
+638;2026-04-11;Reforma Escola Municipal;6095;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;30,0;116,54;3496,2;Compra;Fernanda
+639;2026-04-11;Reforma Escola Municipal;6095;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;32,0;15,31;489,92;Compra;Rodrigo
+640;2026-04-11;Reforma Escola Municipal;6095;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;61,0;32,12;1959,32;Compra;Carlos
+641;2026-04-11;Reforma Escola Municipal;8455;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;116,0;18,53;2149,48;Compra;Fernanda
+642;2026-04-11;Reforma Escola Municipal;8455;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;195,0;38,44;7495,8;Compra;Carlos
+643;2026-04-11;Reforma Escola Municipal;8455;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;37,0;25,29;935,73;Compra;Carlos
+644;2026-04-11;Residencial Ipê;4522;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;11,0;99,53;1094,83;Compra;Carlos
+645;2026-04-11;Residencial Ipê;4522;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;14,0;143,12;2003,68;Compra;Rodrigo
+646;2026-04-11;Residencial Ipê;5309;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;-25,0;35,9;-897,5;Devolução;Carlos
+647;2026-04-11;Residencial Ipê;5309;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;47,0;19,58;920,26;Compra;Rodrigo
+648;2026-04-11;Residencial Ipê;7655;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;22,0;46,91;1032,02;Compra;Fernanda
+649;2026-04-11;Residencial Ipê;7655;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;6,0;78,09;468,54;Compra;Fernanda
+650;2026-04-13;Residencial Ipê;4533;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;28,5;144,48;4117,68;Compra;Carlos
+651;2026-04-13;Residencial Ipê;4533;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;19,0;99,71;1894,49;Compra;Carlos
+652;2026-04-13;Residencial Ipê;5296;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;60,0;19,59;1175,4;Compra;Rodrigo
+653;2026-04-13;Residencial Ipê;5296;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;40,0;14,8;592,0;Compra;Fernanda
+654;2026-04-13;Residencial Ipê;7215;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;2,0;501,2;1002,4;Compra;Fernanda
+655;2026-04-13;Residencial Ipê;7215;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;22,0;56,0;1232,0;Compra;Carlos
+656;2026-04-13;Residencial Ipê;7215;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;113,0;22,7;2565,1;Compra;Carlos
+657;2026-04-13;Residencial Ipê;7215;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;145,0;67,6;9802,0;Compra;Fernanda
+658;2026-04-14;Galpão Serra;7768;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;12,0;245,54;2946,48;Compra;Fernanda
+659;2026-04-14;Reforma Escola Municipal;5462;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;101,0;53,74;5427,74;Compra;Rodrigo
+660;2026-04-14;Residencial Ipê;4529;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;25,0;99,27;2481,75;Compra;Fernanda
+661;2026-04-14;Residencial Ipê;4529;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;3,0;148,41;445,23;Compra;Rodrigo
+662;2026-04-14;Residencial Ipê;5163;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;49,0;19,68;964,32;Compra;Fernanda
+663;2026-04-14;Residencial Ipê;5163;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;116,0;53,6;6217,6;Compra;Carlos
+664;2026-04-14;Residencial Ipê;5163;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;133,0;35,27;4690,91;Compra;Rodrigo
+665;2026-04-15;Galpão Serra;8300;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;189,0;25,71;4859,19;Compra;Carlos
+666;2026-04-15;Galpão Serra;8300;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;48,0;17,85;856,8;Compra;Rodrigo
+667;2026-04-15;Galpão Serra;8300;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3812,0;2,42;9225,04;Compra;Carlos
+668;2026-04-15;Galpão Serra;8300;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;2398,0;4,08;9783,84;Compra;Fernanda
+669;2026-04-16;Galpão Serra;2079;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;25,25;130,31;3290,33;Compra;Carlos
+670;2026-04-16;Galpão Serra;8140;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;5,25;519,79;2728,9;Compra;Carlos
+671;2026-04-16;Reforma Escola Municipal;6162;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;118,0;33,15;3911,7;Compra;Carlos
+672;2026-04-16;Reforma Escola Municipal;6162;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;30,0;117,3;3519,0;Compra;Rodrigo
+673;2026-04-16;Reforma Escola Municipal;6162;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;79,0;14,9;1177,1;Compra;Carlos
+674;2026-04-16;Residencial Ipê;5281;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;33,0;14,35;473,55;Compra;Rodrigo
+675;2026-04-16;Residencial Ipê;5281;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;-4,0;35,73;-142,92;Devolução;Rodrigo
+676;2026-04-16;Residencial Ipê;5281;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;27,0;51,88;1400,76;Compra;Fernanda
+677;2026-04-17;Galpão Serra;5387;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;131,0;54,65;7159,15;Compra;Fernanda
+678;2026-04-17;Galpão Serra;7788;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;1,0;236,77;236,77;Compra;Rodrigo
+679;2026-04-17;Galpão Serra;7788;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;8,0;82,6;660,8;Compra;Rodrigo
+680;2026-04-17;Galpão Serra;7822;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;20,0;47,12;942,4;Compra;Rodrigo
+681;2026-04-17;Galpão Serra;7822;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;7,0;250,92;1756,44;Compra;Carlos
+682;2026-04-17;Galpão Serra;7822;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;7,0;82,35;576,45;Compra;Carlos
+683;2026-04-17;Reforma Escola Municipal;2129;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;23,5;134,64;3164,04;Compra;Fernanda
+684;2026-04-17;Reforma Escola Municipal;2129;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;20,0;138,58;2771,6;Compra;Rodrigo
+685;2026-04-17;Residencial Ipê;6004;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;49,0;33,68;1650,32;Compra;Fernanda
+686;2026-04-17;Residencial Ipê;8145;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;136,0;18,44;2507,84;Compra;Rodrigo
+687;2026-04-17;Residencial Ipê;8145;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3034,0;2,48;7524,32;Compra;Rodrigo
+688;2026-04-17;Residencial Ipê;8145;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;100,0;24,56;2456,0;Compra;Carlos
+689;2026-04-17;Residencial Ipê;8145;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;195,0;40,97;7989,15;Compra;Fernanda
+690;2026-04-18;Galpão Serra;6010;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;62,0;33,21;2059,02;Compra;Carlos
+691;2026-04-18;Galpão Serra;6010;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;33,0;15,09;497,97;Compra;Rodrigo
+692;2026-04-18;Galpão Serra;7281;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;5,0;493,7;2468,5;Compra;Carlos
+693;2026-04-18;Galpão Serra;7281;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;14,0;55,14;771,96;Compra;Rodrigo
+694;2026-04-18;Residencial Ipê;8224;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;245,0;4,18;1024,1;Compra;Fernanda
+695;2026-04-18;Residencial Ipê;8227;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;59,0;40,57;2393,63;Compra;Carlos
+696;2026-04-18;Residencial Ipê;8227;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;198,0;18,32;3627,36;Compra;Fernanda
+697;2026-04-18;Residencial Ipê;8227;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2769,0;2,4;6645,6;Compra;Carlos
+698;2026-04-20;Reforma Escola Municipal;2128;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;18,0;139,07;2503,26;Compra;Carlos
+699;2026-04-20;Reforma Escola Municipal;2128;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;5,25;134,46;705,92;Compra;Fernanda
+700;2026-04-20;Reforma Escola Municipal;8341;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;15,0;334,18;5012,7;Compra;Fernanda
+701;2026-04-20;Reforma Escola Municipal;8341;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;25,0;93,48;2337,0;Compra;Carlos
+702;2026-04-20;Residencial Ipê;1974;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;28,0;133,82;3746,96;Compra;Carlos
+703;2026-04-20;Residencial Ipê;8108;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;36,0;543,16;19553,76;Compra;Fernanda
+704;2026-04-21;Galpão Serra;6029;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;118,0;14,57;1719,26;Compra;Fernanda
+705;2026-04-21;Galpão Serra;6029;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;83,0;33,63;2791,29;Compra;Fernanda
+706;2026-04-21;Galpão Serra;6029;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;53,0;116,96;6198,88;Compra;Carlos
+707;2026-04-21;Residencial Ipê;7217;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;2,0;511,97;1023,94;Compra;Carlos
+708;2026-04-22;Galpão Serra;8279;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;9,0;91,73;825,57;Compra;Rodrigo
+709;2026-04-22;Reforma Escola Municipal;6125;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;114,0;15,2;1732,8;Compra;Fernanda
+710;2026-04-22;Reforma Escola Municipal;6125;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;61,0;32,12;1959,32;Compra;Rodrigo
+711;2026-04-22;Reforma Escola Municipal;6125;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;35,0;118,98;4164,3;Compra;Carlos
+712;2026-04-22;Residencial Ipê;7593;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;6,0;583,88;3503,28;Compra;Rodrigo
+713;2026-04-22;Residencial Ipê;8154;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;972,0;4,1;3985,2;Compra;Rodrigo
+714;2026-04-22;Residencial Ipê;8193;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2363,0;2,38;5623,94;Compra;Fernanda
+715;2026-04-23;Galpão Serra;4569;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;7,0;141,66;991,62;Compra;Rodrigo
+716;2026-04-23;Galpão Serra;4569;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;21,0;97,85;2054,85;Compra;Fernanda
+717;2026-04-23;Galpão Serra;5359;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;85,0;36,92;3138,2;Compra;Rodrigo
+718;2026-04-23;Galpão Serra;6023;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;50,0;121,43;6071,5;Compra;Carlos
+719;2026-04-23;Galpão Serra;6023;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;91,0;15,3;1392,3;Compra;Rodrigo
+720;2026-04-23;Galpão Serra;7354;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;20,0;53,57;1071,4;Compra;Rodrigo
+721;2026-04-23;Galpão Serra;7354;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;93,0;21,89;2035,77;Compra;Carlos
+722;2026-04-23;Galpão Serra;7354;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;6,0;515,95;3095,7;Compra;Carlos
+723;2026-04-23;Galpão Serra;7354;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;27,0;70,81;1911,87;Compra;Carlos
+724;2026-04-23;Residencial Ipê;7648;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;7,0;247,68;1733,76;Compra;Carlos
+725;2026-04-24;Galpão Serra;7339;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;6,0;483,64;2901,84;Compra;Rodrigo
+726;2026-04-24;Reforma Escola Municipal;8315;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;24,0;91,65;2199,6;Compra;Fernanda
+727;2026-04-24;Residencial Ipê;8201;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;174,0;40,1;6977,4;Compra;Rodrigo
+728;2026-04-24;Residencial Ipê;8201;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;13,0;24,93;324,09;Compra;Carlos
+729;2026-04-24;Residencial Ipê;8201;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3706,0;2,42;8968,52;Compra;Fernanda
+730;2026-04-24;Residencial Ipê;8201;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1464,0;4,32;6324,48;Compra;Fernanda
+731;2026-04-25;Galpão Serra;7256;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;83,0;22,97;1906,51;Compra;Fernanda
+732;2026-04-25;Galpão Serra;7256;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;2,0;497,88;995,76;Compra;Rodrigo
+733;2026-04-25;Galpão Serra;7256;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;96,0;71,77;6889,92;Compra;Rodrigo
+734;2026-04-25;Reforma Escola Municipal;7400;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;51,0;22,19;1131,69;Compra;Rodrigo
+735;2026-04-25;Reforma Escola Municipal;7400;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;4,0;495,3;1981,2;Compra;Fernanda
+736;2026-04-25;Reforma Escola Municipal;7411;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;10,0;22,33;223,3;Compra;Rodrigo
+737;2026-04-25;Reforma Escola Municipal;7915;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;5,0;248,9;1244,5;Compra;Fernanda
+738;2026-04-25;Residencial Ipê;5221;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;53,0;19,38;1027,14;Compra;Carlos
+739;2026-04-25;Residencial Ipê;5221;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;135,0;54,01;7291,35;Compra;Fernanda
+740;2026-04-25;Residencial Ipê;7155;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;27,0;54,54;1472,58;Compra;Rodrigo
+741;2026-04-25;Residencial Ipê;7706;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;4,0;82,98;331,92;Compra;Rodrigo
+742;2026-04-27;Galpão Serra;8343;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;104,0;25,74;2676,96;Compra;Fernanda
+743;2026-04-27;Reforma Escola Municipal;8339;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;13,0;328,53;4270,89;Compra;Rodrigo
+744;2026-04-27;Reforma Escola Municipal;8339;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;9,0;93,64;842,76;Compra;Rodrigo
+745;2026-04-27;Residencial Ipê;5236;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;63,0;14,19;893,97;Compra;Rodrigo
+746;2026-04-27;Residencial Ipê;5236;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;122,0;53,51;6528,22;Compra;Carlos
+747;2026-04-28;Galpão Serra;6054;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;117,0;33,68;3940,56;Compra;Carlos
+748;2026-04-28;Galpão Serra;6054;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;59,0;124,46;7343,14;Compra;Carlos
+749;2026-04-28;Galpão Serra;6064;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;60,0;31,95;1917,0;Compra;Fernanda
+750;2026-04-28;Galpão Serra;6064;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;106,0;14,57;1544,42;Compra;Fernanda
+751;2026-04-28;Galpão Serra;7257;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;46,0;71,6;3293,6;Compra;Fernanda
+752;2026-04-28;Galpão Serra;7257;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;1,0;517,57;517,57;Compra;Fernanda
+753;2026-04-28;Galpão Serra;7257;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;5,0;56,11;280,55;Compra;Carlos
+754;2026-04-28;Galpão Serra;7257;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;91,0;22,71;2066,61;Compra;Fernanda
+755;2026-04-28;Reforma Escola Municipal;7881;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;5,0;78,71;393,55;Compra;Rodrigo
+756;2026-04-28;Residencial Ipê;2033;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;8,0;134,59;1076,72;Compra;Fernanda
+757;2026-04-28;Residencial Ipê;5950;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;32,0;15,09;482,88;Compra;Fernanda
+758;2026-04-28;Residencial Ipê;5950;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;21,0;121,9;2559,9;Compra;Rodrigo
+759;2026-04-28;Residencial Ipê;7223;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;3,0;501,15;1503,45;Compra;Fernanda
+760;2026-04-28;Residencial Ipê;7231;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;4,0;498,44;1993,76;Compra;Fernanda
+761;2026-04-28;Residencial Ipê;7611;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;595,75;1787,25;Compra;Fernanda
+762;2026-04-28;Residencial Ipê;7611;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;36,0;46,29;1666,44;Compra;Carlos
+763;2026-04-28;Residencial Ipê;7611;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;3,0;79,88;239,64;Compra;Carlos
+764;2026-04-28;Residencial Ipê;7611;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;10,0;240,57;2405,7;Compra;Fernanda
+765;2026-04-29;Reforma Escola Municipal;8352;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;17,0;88,53;1505,01;Compra;Carlos
+766;2026-04-29;Residencial Ipê;5293;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;55,0;19,32;1062,6;Compra;Fernanda
+767;2026-04-29;Residencial Ipê;7675;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;5,0;251,3;1256,5;Compra;Fernanda
+768;2026-04-29;Residencial Ipê;7675;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;1,0;565,26;565,26;Compra;Carlos
+769;2026-04-29;Residencial Ipê;7675;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;1,0;80,89;80,89;Compra;Fernanda
+770;2026-04-29;Residencial Ipê;7675;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;-3,0;45,44;-136,32;Devolução;Carlos
+771;2026-04-30;Galpão Serra;7837;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;6,0;240,22;1441,32;Compra;Carlos
+772;2026-04-30;Galpão Serra;7837;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;570,65;1711,95;Compra;Rodrigo
+773;2026-04-30;Galpão Serra;7837;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;11,0;80,72;887,92;Compra;Rodrigo
+774;2026-05-01;Residencial Ipê;5305;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;-2,0;19,48;-38,96;Devolução;Carlos
+775;2026-05-01;Residencial Ipê;5305;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;61,0;14,15;863,15;Compra;Rodrigo
+776;2026-05-01;Residencial Ipê;7176;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;36,0;21,96;790,56;Compra;Carlos
+777;2026-05-01;Residencial Ipê;7176;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;-1,0;504,46;-504,46;Devolução;Carlos
+778;2026-05-01;Residencial Ipê;7176;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;28,0;71,19;1993,32;Compra;Rodrigo
+779;2026-05-02;Galpão Serra;2048;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;15,0;137,71;2065,65;Compra;Carlos
+780;2026-05-02;Galpão Serra;7808;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;5,0;567,2;2836,0;Compra;Fernanda
+781;2026-05-02;Galpão Serra;7808;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;-1,0;80,92;-80,92;Devolução;Fernanda
+782;2026-05-02;Galpão Serra;7808;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;23,0;46,2;1062,6;Compra;Fernanda
+783;2026-05-02;Galpão Serra;7808;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;2,0;250,72;501,44;Compra;Rodrigo
+784;2026-05-02;Residencial Ipê;5929;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;17,0;121,91;2072,47;Compra;Carlos
+785;2026-05-02;Residencial Ipê;5929;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;59,0;15,42;909,78;Compra;Carlos
+786;2026-05-02;Residencial Ipê;5929;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;36,0;33,95;1222,2;Compra;Carlos
+787;2026-05-02;Residencial Ipê;8102;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;21,0;535,65;11248,65;Compra;Carlos
+788;2026-05-04;Galpão Serra;7794;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;7,0;81,66;571,62;Compra;Rodrigo
+789;2026-05-05;Galpão Serra;5313;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;16,0;36,87;589,92;Compra;Fernanda
+790;2026-05-05;Galpão Serra;5411;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;131,0;35,53;4654,43;Compra;Carlos
+791;2026-05-05;Galpão Serra;5411;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;48,0;14,37;689,76;Compra;Carlos
+792;2026-05-05;Galpão Serra;5411;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;56,0;53,37;2988,72;Compra;Fernanda
+793;2026-05-05;Galpão Serra;5411;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;38,0;20,29;771,02;Compra;Rodrigo
+794;2026-05-05;Residencial Ipê;2015;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;6,0;129,86;779,16;Compra;Rodrigo
+795;2026-05-05;Residencial Ipê;2015;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;25,5;138,23;3524,86;Compra;Carlos
+796;2026-05-05;Residencial Ipê;7620;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;8,0;80,27;642,16;Compra;Fernanda
+797;2026-05-05;Residencial Ipê;7620;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;1,0;599,39;599,39;Compra;Carlos
+798;2026-05-05;Residencial Ipê;8257;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2269,0;2,46;5581,74;Compra;Fernanda
+799;2026-05-05;Residencial Ipê;8257;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;163,0;41,31;6733,53;Compra;Fernanda
+800;2026-05-06;Galpão Serra;4551;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;21,0;150,52;3160,92;Compra;Fernanda
+801;2026-05-06;Galpão Serra;4551;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;22,0;103,11;2268,42;Compra;Carlos
+802;2026-05-06;Galpão Serra;8361;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;14,0;18,28;255,92;Compra;Rodrigo
+803;2026-05-06;Galpão Serra;8361;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;56,0;41,34;2315,04;Compra;Rodrigo
+804;2026-05-06;Reforma Escola Municipal;8369;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;19,0;183,26;3481,94;Compra;Carlos
+805;2026-05-06;Residencial Ipê;7180;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;108,0;23,24;2509,92;Compra;Rodrigo
+806;2026-05-06;Residencial Ipê;7180;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;45,0;69,81;3141,45;Compra;Rodrigo
+807;2026-05-07;Galpão Serra;8265;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;3,0;93,2;279,6;Compra;Fernanda
+808;2026-05-07;Galpão Serra;8265;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;19,0;183,88;3493,72;Compra;Fernanda
+809;2026-05-07;Galpão Serra;8265;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;10,0;350,14;3501,4;Compra;Rodrigo
+810;2026-05-08;Residencial Ipê;5170;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;78,0;36,26;2828,28;Compra;Carlos
+811;2026-05-08;Residencial Ipê;8157;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;81,0;25,48;2063,88;Compra;Fernanda
+812;2026-05-09;Galpão Serra;7767;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;10,0;245,34;2453,4;Compra;Fernanda
+813;2026-05-09;Galpão Serra;8364;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;2236,0;4,15;9279,4;Compra;Fernanda
+814;2026-05-09;Galpão Serra;8364;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;141,0;18,3;2580,3;Compra;Fernanda
+815;2026-05-09;Reforma Escola Municipal;7409;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;47,0;72,06;3386,82;Compra;Rodrigo
+816;2026-05-09;Reforma Escola Municipal;7409;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;28,0;53,76;1505,28;Compra;Carlos
+817;2026-05-09;Reforma Escola Municipal;7409;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;-16,0;23,08;-369,28;Devolução;Fernanda
+818;2026-05-09;Reforma Escola Municipal;7409;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;3,0;489,38;1468,14;Compra;Carlos
+819;2026-05-09;Residencial Ipê;8109;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3597,0;2,42;8704,74;Compra;Carlos
+820;2026-05-09;Residencial Ipê;8109;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;400,0;4,3;1720,0;Compra;Rodrigo
+821;2026-05-09;Residencial Ipê;8251;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;13,0;343,04;4459,52;Compra;Carlos
+822;2026-05-11;Galpão Serra;7332;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;50,0;22,89;1144,5;Compra;Carlos
+823;2026-05-11;Galpão Serra;7332;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;6,0;494,87;2969,22;Compra;Rodrigo
+824;2026-05-11;Reforma Escola Municipal;6149;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;85,0;14,78;1256,3;Compra;Fernanda
+825;2026-05-11;Reforma Escola Municipal;6149;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;26,0;123,22;3203,72;Compra;Fernanda
+826;2026-05-11;Reforma Escola Municipal;6149;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;59,0;32,29;1905,11;Compra;Fernanda
+827;2026-05-12;Galpão Serra;7351;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;13,0;56,52;734,76;Compra;Rodrigo
+828;2026-05-12;Galpão Serra;7351;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;1,0;519,67;519,67;Compra;Carlos
+829;2026-05-12;Galpão Serra;8260;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;17,0;188,48;3204,16;Compra;Fernanda
+830;2026-05-12;Reforma Escola Municipal;7896;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;28,0;48,18;1349,04;Compra;Rodrigo
+831;2026-05-12;Reforma Escola Municipal;7896;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;4,0;567,88;2271,52;Compra;Carlos
+832;2026-05-12;Reforma Escola Municipal;8424;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;70,0;24,48;1713,6;Compra;Rodrigo
+833;2026-05-12;Reforma Escola Municipal;8424;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3149,0;2,46;7746,54;Compra;Rodrigo
+834;2026-05-12;Residencial Ipê;7193;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;-4,0;56,51;-226,04;Devolução;Fernanda
+835;2026-05-12;Residencial Ipê;7193;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;4,0;494,06;1976,24;Compra;Fernanda
+836;2026-05-12;Residencial Ipê;7193;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;55,0;70,44;3874,2;Compra;Rodrigo
+837;2026-05-12;Residencial Ipê;7193;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;17,0;21,77;370,09;Compra;Rodrigo
+838;2026-05-13;Galpão Serra;8119;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;15,0;525,29;7879,35;Compra;Carlos
+839;2026-05-15;Residencial Ipê;7676;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;23,0;47,26;1086,98;Compra;Rodrigo
+840;2026-05-16;Galpão Serra;4582;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;16,0;103,91;1662,56;Compra;Fernanda
+841;2026-05-16;Galpão Serra;4582;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;5,5;147,16;809,38;Compra;Carlos
+842;2026-05-16;Reforma Escola Municipal;6130;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;118,0;33,86;3995,48;Compra;Carlos
+843;2026-05-16;Reforma Escola Municipal;6130;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;14,0;124,75;1746,5;Compra;Fernanda
+844;2026-05-16;Residencial Ipê;2040;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;2,5;127,85;319,62;Compra;Fernanda
+845;2026-05-16;Residencial Ipê;2040;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;11,0;141,98;1561,78;Compra;Carlos
+846;2026-05-16;Residencial Ipê;5152;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;66,0;20,55;1356,3;Compra;Rodrigo
+847;2026-05-16;Residencial Ipê;7606;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;9,0;242,58;2183,22;Compra;Rodrigo
+848;2026-05-16;Residencial Ipê;7606;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;1,0;575,3;575,3;Compra;Fernanda
+849;2026-05-16;Residencial Ipê;7606;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;6,0;46,04;276,24;Compra;Rodrigo
+850;2026-05-16;Residencial Ipê;7606;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;2,0;80,18;160,36;Compra;Fernanda
+851;2026-05-18;Reforma Escola Municipal;7394;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;-15,0;22,63;-339,45;Devolução;Fernanda
+852;2026-05-18;Reforma Escola Municipal;7846;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;1,0;579,42;579,42;Compra;Fernanda
+853;2026-05-18;Reforma Escola Municipal;7846;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;24,0;47,57;1141,68;Compra;Carlos
+854;2026-05-18;Residencial Ipê;8199;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;23,0;90,69;2085,87;Compra;Fernanda
+855;2026-05-18;Residencial Ipê;8199;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;17,0;348,87;5930,79;Compra;Carlos
+856;2026-05-18;Residencial Ipê;8199;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;12,0;185,82;2229,84;Compra;Carlos
+857;2026-05-19;Reforma Escola Municipal;5482;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;148,0;14,14;2092,72;Compra;Rodrigo
+858;2026-05-19;Reforma Escola Municipal;5482;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;80,0;19,85;1588,0;Compra;Fernanda
+859;2026-05-19;Residencial Ipê;5193;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;19,0;14,28;271,32;Compra;Rodrigo
+860;2026-05-19;Residencial Ipê;8109;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;27,0;530,95;14335,65;Compra;Rodrigo
+861;2026-05-19;Residencial Ipê;8174;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;4,0;332,24;1328,96;Compra;Rodrigo
+862;2026-05-20;Galpão Serra;2059;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;11,0;138,82;1527,02;Compra;Carlos
+863;2026-05-20;Galpão Serra;2059;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;7,5;134,8;1011,0;Compra;Rodrigo
+864;2026-05-20;Galpão Serra;5316;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;95,0;36,97;3512,15;Compra;Rodrigo
+865;2026-05-20;Galpão Serra;5316;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;60,0;15,1;906,0;Compra;Carlos
+866;2026-05-20;Galpão Serra;5316;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;106,0;52,58;5573,48;Compra;Carlos
+867;2026-05-20;Galpão Serra;5316;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;48,0;19,51;936,48;Compra;Carlos
+868;2026-05-20;Galpão Serra;5400;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;48,0;52,71;2530,08;Compra;Fernanda
+869;2026-05-20;Galpão Serra;5400;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;76,0;36,25;2755,0;Compra;Carlos
+870;2026-05-20;Galpão Serra;8375;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;69,0;26,02;1795,38;Compra;Fernanda
+871;2026-05-20;Galpão Serra;8375;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;348,0;4,3;1496,4;Compra;Fernanda
+872;2026-05-20;Galpão Serra;8375;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;77,0;41,41;3188,57;Compra;Carlos
+873;2026-05-20;Reforma Escola Municipal;7909;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;6,0;573,69;3442,14;Compra;Carlos
+874;2026-05-20;Reforma Escola Municipal;7909;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;10,0;83,89;838,9;Compra;Rodrigo
+875;2026-05-20;Reforma Escola Municipal;7909;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;8,0;243,06;1944,48;Compra;Fernanda
+876;2026-05-20;Reforma Escola Municipal;7909;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;21,0;48,73;1023,33;Compra;Fernanda
+877;2026-05-21;Galpão Serra;7343;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;100,0;68,24;6824,0;Compra;Rodrigo
+878;2026-05-21;Reforma Escola Municipal;7403;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;58,0;70,06;4063,48;Compra;Fernanda
+879;2026-05-21;Residencial Ipê;5258;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;117,0;55,07;6443,19;Compra;Fernanda
+880;2026-05-21;Residencial Ipê;5258;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;98,0;14,13;1384,74;Compra;Carlos
+881;2026-05-21;Residencial Ipê;8178;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;18,0;25,17;453,06;Compra;Carlos
+882;2026-05-21;Residencial Ipê;8178;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;110,0;18,02;1982,2;Compra;Rodrigo
+883;2026-05-21;Residencial Ipê;8252;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;162,0;17,82;2886,84;Compra;Fernanda
+884;2026-05-22;Galpão Serra;8313;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;76,0;40,92;3109,92;Compra;Rodrigo
+885;2026-05-22;Galpão Serra;8313;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;549,0;4,19;2300,31;Compra;Carlos
+886;2026-05-22;Residencial Ipê;8163;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1748,0;4,23;7394,04;Compra;Fernanda
+887;2026-05-22;Residencial Ipê;8163;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;125,0;18,78;2347,5;Compra;Rodrigo
+888;2026-05-22;Residencial Ipê;8163;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3310,0;2,39;7910,9;Compra;Carlos
+889;2026-05-22;Residencial Ipê;8185;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;11,0;92,9;1021,9;Compra;Fernanda
+890;2026-05-22;Residencial Ipê;8185;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;19,0;189,8;3606,2;Compra;Carlos
+891;2026-05-22;Residencial Ipê;8185;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;8,0;347,51;2780,08;Compra;Carlos
+892;2026-05-22;Residencial Ipê;8204;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;69,0;18,73;1292,37;Compra;Rodrigo
+893;2026-05-22;Residencial Ipê;8204;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;119,0;39,34;4681,46;Compra;Fernanda
+894;2026-05-22;Residencial Ipê;8204;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1132,0;4,2;4754,4;Compra;Fernanda
+895;2026-05-22;Residencial Ipê;8204;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;159,0;24,67;3922,53;Compra;Fernanda
+896;2026-05-23;Galpão Serra;6034;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;27,0;32,97;890,19;Compra;Carlos
+897;2026-05-23;Galpão Serra;6034;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;55,0;125,11;6881,05;Compra;Fernanda
+898;2026-05-23;Galpão Serra;6075;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;15,0;117,39;1760,85;Compra;Rodrigo
+899;2026-05-23;Galpão Serra;6075;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;90,0;15,09;1358,1;Compra;Rodrigo
+900;2026-05-23;Galpão Serra;8284;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;6,0;339,61;2037,66;Compra;Carlos
+901;2026-05-23;Galpão Serra;8284;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;10,0;180,44;1804,4;Compra;Fernanda
+902;2026-05-23;Residencial Ipê;5165;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;41,0;52,66;2159,06;Compra;Carlos
+903;2026-05-23;Residencial Ipê;5165;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;87,0;14,64;1273,68;Compra;Rodrigo
+904;2026-05-23;Residencial Ipê;5165;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;58,0;19,55;1133,9;Compra;Carlos
+905;2026-05-23;Residencial Ipê;5195;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;6,0;19,71;118,26;Compra;Rodrigo
+906;2026-05-23;Residencial Ipê;5195;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;55,0;34,89;1918,95;Compra;Carlos
+907;2026-05-23;Residencial Ipê;5195;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;139,0;54,15;7526,85;Compra;Fernanda
+908;2026-05-23;Residencial Ipê;5217;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;23,0;14,55;334,65;Compra;Carlos
+909;2026-05-23;Residencial Ipê;5217;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;131,0;35,85;4696,35;Compra;Rodrigo
+910;2026-05-23;Residencial Ipê;5217;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;101,0;55,49;5604,49;Compra;Fernanda
+911;2026-05-23;Residencial Ipê;5217;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;59,0;19,53;1152,27;Compra;Carlos
+912;2026-05-25;Reforma Escola Municipal;7373;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;13,0;22,59;293,67;Compra;Fernanda
+913;2026-05-25;Reforma Escola Municipal;7373;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;17,0;54,39;924,63;Compra;Fernanda
+914;2026-05-25;Reforma Escola Municipal;7843;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;8,0;83,65;669,2;Compra;Fernanda
+915;2026-05-25;Reforma Escola Municipal;7843;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;7,0;48,74;341,18;Compra;Fernanda
+916;2026-05-25;Reforma Escola Municipal;7843;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;-2,0;240,99;-481,98;Devolução;Carlos
+917;2026-05-25;Reforma Escola Municipal;7843;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;1,0;599,66;599,66;Compra;Carlos
+918;2026-05-25;Residencial Ipê;5996;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;67,0;32,18;2156,06;Compra;Carlos
+919;2026-05-26;Galpão Serra;4562;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;30,0;143,24;4297,2;Compra;Fernanda
+920;2026-05-26;Galpão Serra;4562;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;14,0;99,22;1389,08;Compra;Rodrigo
+921;2026-05-26;Galpão Serra;7289;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;2,0;493,72;987,44;Compra;Fernanda
+922;2026-05-26;Reforma Escola Municipal;8376;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;-1,0;89,44;-89,44;Devolução;Carlos
+923;2026-05-26;Reforma Escola Municipal;8376;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;15,0;180,44;2706,6;Compra;Rodrigo
+924;2026-05-26;Reforma Escola Municipal;8376;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;16,0;342,26;5476,16;Compra;Fernanda
+925;2026-05-28;Residencial Ipê;1989;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;24,0;143,38;3441,12;Compra;Rodrigo
+926;2026-05-28;Residencial Ipê;1989;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;30,0;135,71;4071,3;Compra;Rodrigo
+927;2026-05-28;Residencial Ipê;7614;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;10,0;81,75;817,5;Compra;Fernanda
+928;2026-05-28;Residencial Ipê;7633;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;10,0;80,69;806,9;Compra;Carlos
+929;2026-05-28;Residencial Ipê;7633;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;37,0;46,19;1709,03;Compra;Carlos
+930;2026-05-29;Galpão Serra;5334;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;60,0;14,64;878,4;Compra;Rodrigo
+931;2026-05-29;Galpão Serra;7744;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;4,0;79,04;316,16;Compra;Fernanda
+932;2026-05-29;Reforma Escola Municipal;5424;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;38,0;35,88;1363,44;Compra;Rodrigo
+933;2026-05-29;Reforma Escola Municipal;5424;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;39,0;14,62;570,18;Compra;Fernanda
+934;2026-05-29;Reforma Escola Municipal;5424;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;138,0;55,02;7592,76;Compra;Rodrigo
+935;2026-05-30;Galpão Serra;8408;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2932,0;2,41;7066,12;Compra;Rodrigo
+936;2026-05-30;Reforma Escola Municipal;8347;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;2,0;178,18;356,36;Compra;Carlos
+937;2026-05-30;Residencial Ipê;8190;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;6,0;93,96;563,76;Compra;Fernanda
+938;2026-06-01;Galpão Serra;8295;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;14,0;182,1;2549,4;Compra;Fernanda
+939;2026-06-01;Galpão Serra;8295;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;9,0;95,04;855,36;Compra;Rodrigo
+940;2026-06-01;Galpão Serra;8295;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;12,0;343,9;4126,8;Compra;Fernanda
+941;2026-06-01;Residencial Ipê;7248;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;93,0;23,22;2159,46;Compra;Rodrigo
+942;2026-06-01;Residencial Ipê;7248;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;13,0;57,3;744,9;Compra;Carlos
+943;2026-06-01;Residencial Ipê;7581;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;5,0;577,63;2888,15;Compra;Rodrigo
+944;2026-06-01;Residencial Ipê;7581;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;9,0;83,92;755,28;Compra;Fernanda
+945;2026-06-01;Residencial Ipê;8233;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;150,0;40,09;6013,5;Compra;Fernanda
+946;2026-06-01;Residencial Ipê;8233;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;200,0;25,07;5014,0;Compra;Carlos
+947;2026-06-02;Reforma Escola Municipal;6108;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;43,0;33,98;1461,14;Compra;Rodrigo
+948;2026-06-02;Reforma Escola Municipal;6108;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;103,0;15,2;1565,6;Compra;Carlos
+949;2026-06-02;Reforma Escola Municipal;6108;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;55,0;121,39;6676,45;Compra;Rodrigo
+950;2026-06-02;Reforma Escola Municipal;8487;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;178,0;24,68;4393,04;Compra;Carlos
+951;2026-06-02;Reforma Escola Municipal;8487;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1648,0;4,38;7218,24;Compra;Fernanda
+952;2026-06-02;Residencial Ipê;8187;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;135,0;24,87;3357,45;Compra;Fernanda
+953;2026-06-02;Residencial Ipê;8187;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;92,0;18,9;1738,8;Compra;Carlos
+954;2026-06-03;Galpão Serra;8270;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;11,0;90,93;1000,23;Compra;Carlos
+955;2026-06-03;Galpão Serra;8270;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;2,0;350,91;701,82;Compra;Fernanda
+956;2026-06-03;Galpão Serra;8270;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;14,0;187,1;2619,4;Compra;Carlos
+957;2026-06-03;Reforma Escola Municipal;8310;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;7,0;352,05;2464,35;Compra;Carlos
+958;2026-06-03;Reforma Escola Municipal;8310;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;22,0;94,74;2084,28;Compra;Rodrigo
+959;2026-06-03;Residencial Ipê;8166;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;168,0;39,36;6612,48;Compra;Carlos
+960;2026-06-03;Residencial Ipê;8166;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;976,0;4,23;4128,48;Compra;Rodrigo
+961;2026-06-03;Residencial Ipê;8166;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;715,0;2,36;1687,4;Compra;Fernanda
+962;2026-06-03;Residencial Ipê;8166;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;163,0;17,94;2924,22;Compra;Rodrigo
+963;2026-06-04;Galpão Serra;4556;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;4,0;98,24;392,96;Compra;Fernanda
+964;2026-06-05;Residencial Ipê;2026;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;24,5;144,26;3534,37;Compra;Fernanda
+965;2026-06-05;Residencial Ipê;5952;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;24,0;126,0;3024,0;Compra;Rodrigo
+966;2026-06-05;Residencial Ipê;5952;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;70,0;14,74;1031,8;Compra;Fernanda
+967;2026-06-05;Residencial Ipê;7705;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;10,0;46,34;463,4;Compra;Fernanda
+968;2026-06-05;Residencial Ipê;8133;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;2305,0;4,11;9473,55;Compra;Fernanda
+969;2026-06-06;Reforma Escola Municipal;6114;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;14,0;32,76;458,64;Compra;Fernanda
+970;2026-06-06;Reforma Escola Municipal;6114;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;19,0;118,92;2259,48;Compra;Fernanda
+971;2026-06-06;Reforma Escola Municipal;6114;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;46,0;14,94;687,24;Compra;Carlos
+972;2026-06-06;Reforma Escola Municipal;7376;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;2,0;509,77;1019,54;Compra;Carlos
+973;2026-06-06;Reforma Escola Municipal;7376;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;28,0;72,55;2031,4;Compra;Rodrigo
+974;2026-06-08;Reforma Escola Municipal;5460;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;52,0;53,2;2766,4;Compra;Rodrigo
+975;2026-06-08;Reforma Escola Municipal;7910;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;8,0;83,37;666,96;Compra;Carlos
+976;2026-06-08;Reforma Escola Municipal;7910;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;2,0;243,61;487,22;Compra;Fernanda
+977;2026-06-08;Reforma Escola Municipal;7910;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;608,29;1824,87;Compra;Rodrigo
+978;2026-06-08;Reforma Escola Municipal;7910;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;28,0;47,23;1322,44;Compra;Carlos
+979;2026-06-09;Galpão Serra;8385;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1990,0;4,35;8656,5;Compra;Carlos
+980;2026-06-09;Galpão Serra;8385;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;42,0;25,74;1081,08;Compra;Rodrigo
+981;2026-06-09;Galpão Serra;8385;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;425,0;2,43;1032,75;Compra;Rodrigo
+982;2026-06-09;Reforma Escola Municipal;5429;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;51,0;52,68;2686,68;Compra;Fernanda
+983;2026-06-09;Reforma Escola Municipal;5429;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;127,0;14,61;1855,47;Compra;Rodrigo
+984;2026-06-09;Reforma Escola Municipal;5429;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;54,0;36,66;1979,64;Compra;Carlos
+985;2026-06-09;Reforma Escola Municipal;5429;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;49,0;20,56;1007,44;Compra;Carlos
+986;2026-06-10;Reforma Escola Municipal;4625;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;17,0;144,71;2460,07;Compra;Fernanda
+987;2026-06-10;Reforma Escola Municipal;4625;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;4,0;104,64;418,56;Compra;Rodrigo
+988;2026-06-10;Residencial Ipê;6001;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;9,0;124,39;1119,51;Compra;Rodrigo
+989;2026-06-10;Residencial Ipê;6001;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;45,0;15,08;678,6;Compra;Rodrigo
+990;2026-06-11;Reforma Escola Municipal;6145;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;42,0;32,7;1373,4;Compra;Carlos
+991;2026-06-11;Residencial Ipê;2011;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;17,0;129,6;2203,2;Compra;Fernanda
+992;2026-06-11;Residencial Ipê;2011;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;27,25;142,03;3870,32;Compra;Fernanda
+993;2026-06-12;Galpão Serra;6090;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;82,0;32,44;2660,08;Compra;Carlos
+994;2026-06-12;Galpão Serra;8393;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;96,0;41,59;3992,64;Compra;Carlos
+995;2026-06-12;Residencial Ipê;7183;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;25,0;57,4;1435,0;Compra;Rodrigo
+996;2026-06-12;Residencial Ipê;7183;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;148,0;22,88;3386,24;Compra;Carlos
+997;2026-06-12;Residencial Ipê;7202;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;37,0;22,34;826,58;Compra;Carlos
+998;2026-06-13;Galpão Serra;5394;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;140,0;36,72;5140,8;Compra;Fernanda
+999;2026-06-13;Galpão Serra;5394;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;68,0;14,66;996,88;Compra;Fernanda
+1000;2026-06-13;Galpão Serra;5394;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;27,0;52,46;1416,42;Compra;Rodrigo
+1001;2026-06-13;Galpão Serra;7828;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;583,66;1750,98;Compra;Fernanda
+1002;2026-06-13;Galpão Serra;7828;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;1,0;80,7;80,7;Compra;Fernanda
+1003;2026-06-13;Galpão Serra;7828;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;34,0;47,02;1598,68;Compra;Carlos
+1004;2026-06-13;Galpão Serra;7828;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;3,0;250,89;752,67;Compra;Fernanda
+1005;2026-06-13;Galpão Serra;8304;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;12,0;92,65;1111,8;Compra;Carlos
+1006;2026-06-13;Galpão Serra;8304;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;4,0;179,4;717,6;Compra;Carlos
+1007;2026-06-13;Galpão Serra;8387;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;634,0;2,46;1559,64;Compra;Carlos
+1008;2026-06-13;Galpão Serra;8387;Depósito Bom Preço Ltda;99158813000171;Cal hidratada CH-III 20 kg;Cimento e argamassa;saco;49,0;18,09;886,41;Compra;Fernanda
+1009;2026-06-13;Galpão Serra;8387;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;87,0;25,32;2202,84;Compra;Rodrigo
+1010;2026-06-13;Galpão Serra;8387;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;448,0;4,36;1953,28;Compra;Fernanda
+1011;2026-06-13;Residencial Ipê;1993;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;2,5;130,75;326,88;Compra;Rodrigo
+1012;2026-06-15;Reforma Escola Municipal;2121;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;8,0;135,0;1080,0;Compra;Carlos
+1013;2026-06-15;Reforma Escola Municipal;7367;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;15,0;54,97;824,55;Compra;Rodrigo
+1014;2026-06-15;Reforma Escola Municipal;8443;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3912,0;2,37;9271,44;Compra;Rodrigo
+1015;2026-06-15;Residencial Ipê;1968;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;12,25;130,57;1599,48;Compra;Fernanda
+1016;2026-06-15;Residencial Ipê;1968;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;30,0;143,31;4299,3;Compra;Carlos
+1017;2026-06-15;Residencial Ipê;5968;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;105,0;33,89;3558,45;Compra;Carlos
+1018;2026-06-15;Residencial Ipê;5968;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;120,0;15,13;1815,6;Compra;Rodrigo
+1019;2026-06-16;Galpão Serra;8293;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1475,0;4,25;6268,75;Compra;Carlos
+1020;2026-06-16;Galpão Serra;8293;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2038,0;2,43;4952,34;Compra;Rodrigo
+1021;2026-06-16;Galpão Serra;8293;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;65,0;25,78;1675,7;Compra;Carlos
+1022;2026-06-16;Galpão Serra;8293;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;96,0;41,16;3951,36;Compra;Fernanda
+1023;2026-06-16;Reforma Escola Municipal;6141;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;14,0;33,49;468,86;Compra;Rodrigo
+1024;2026-06-16;Residencial Ipê;5926;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;82,0;15,14;1241,48;Compra;Carlos
+1025;2026-06-16;Residencial Ipê;5926;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;120,0;33,54;4024,8;Compra;Rodrigo
+1026;2026-06-16;Residencial Ipê;5926;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;30,0;125,6;3768,0;Compra;Fernanda
+1027;2026-06-16;Residencial Ipê;7172;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;19,0;55,78;1059,82;Compra;Rodrigo
+1028;2026-06-16;Residencial Ipê;7172;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;35,0;71,96;2518,6;Compra;Fernanda
+1029;2026-06-16;Residencial Ipê;7172;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;20,0;21,94;438,8;Compra;Fernanda
+1030;2026-06-16;Residencial Ipê;7172;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;4,0;508,46;2033,84;Compra;Rodrigo
+1031;2026-06-17;Galpão Serra;8133;Concreteira Massa Firme Ltda;99884472000111;Concreto usinado fck 25 MPa;Concreto;m³;29,0;555,39;16106,31;Compra;Rodrigo
+1032;2026-06-17;Reforma Escola Municipal;7365;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;95,0;68,62;6518,9;Compra;Carlos
+1033;2026-06-17;Reforma Escola Municipal;7924;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;2,0;83,06;166,12;Compra;Carlos
+1034;2026-06-17;Reforma Escola Municipal;7924;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;2,0;575,11;1150,22;Compra;Fernanda
+1035;2026-06-17;Residencial Ipê;4488;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;25,5;98,89;2521,7;Compra;Rodrigo
+1036;2026-06-17;Residencial Ipê;4488;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;20,25;147,83;2993,56;Compra;Rodrigo
+1037;2026-06-18;Reforma Escola Municipal;6123;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;-4,0;34,11;-136,44;Devolução;Fernanda
+1038;2026-06-18;Reforma Escola Municipal;6123;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;142,0;14,81;2103,02;Compra;Carlos
+1039;2026-06-18;Reforma Escola Municipal;6123;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;5,0;122,72;613,6;Compra;Rodrigo
+1040;2026-06-18;Reforma Escola Municipal;7876;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;3,0;81,63;244,89;Compra;Rodrigo
+1041;2026-06-18;Reforma Escola Municipal;7876;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;578,53;1735,59;Compra;Rodrigo
+1042;2026-06-18;Residencial Ipê;7595;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;6,0;251,41;1508,46;Compra;Fernanda
+1043;2026-06-18;Residencial Ipê;7595;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;39,0;46,1;1797,9;Compra;Carlos
+1044;2026-06-18;Residencial Ipê;7595;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;5,0;79,85;399,25;Compra;Fernanda
+1045;2026-06-19;Residencial Ipê;5159;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;93,0;54,28;5048,04;Compra;Fernanda
+1046;2026-06-19;Residencial Ipê;5264;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;30,0;35,06;1051,8;Compra;Carlos
+1047;2026-06-19;Residencial Ipê;5308;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;94,0;36,25;3407,5;Compra;Carlos
+1048;2026-06-19;Residencial Ipê;5308;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;22,0;14,69;323,18;Compra;Fernanda
+1049;2026-06-19;Residencial Ipê;5308;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;116,0;53,73;6232,68;Compra;Fernanda
+1050;2026-06-19;Residencial Ipê;8261;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;1279,0;4,2;5371,8;Compra;Carlos
+1051;2026-06-19;Residencial Ipê;8261;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;3349,0;2,44;8171,56;Compra;Fernanda
+1052;2026-06-19;Residencial Ipê;8261;Depósito Bom Preço Ltda;99158813000171;Argamassa AC-II 20 kg;Cimento e argamassa;saco;42,0;25,71;1079,82;Compra;Rodrigo
+1053;2026-06-20;Galpão Serra;5341;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;97,0;55,21;5355,37;Compra;Rodrigo
+1054;2026-06-20;Galpão Serra;7763;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;6,0;82,3;493,8;Compra;Rodrigo
+1055;2026-06-20;Galpão Serra;7763;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;12,0;250,67;3008,04;Compra;Rodrigo
+1056;2026-06-20;Galpão Serra;7763;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;6,0;608,51;3651,06;Compra;Rodrigo
+1057;2026-06-20;Residencial Ipê;2047;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;17,0;138,88;2360,96;Compra;Fernanda
+1058;2026-06-22;Galpão Serra;4557;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;8,0;142,52;1140,16;Compra;Fernanda
+1059;2026-06-22;Galpão Serra;4557;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;8,0;97,93;783,44;Compra;Fernanda
+1060;2026-06-22;Reforma Escola Municipal;6166;Madeireira Tronco Ltda;99940557000170;Compensado resinado 18 mm;Madeira;chapa;30,0;121,42;3642,6;Compra;Carlos
+1061;2026-06-22;Reforma Escola Municipal;6166;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;87,0;32,8;2853,6;Compra;Rodrigo
+1062;2026-06-22;Reforma Escola Municipal;6166;Madeireira Tronco Ltda;99940557000170;Pontalete de eucalipto 3 m;Madeira;un;34,0;15,11;513,74;Compra;Fernanda
+1063;2026-06-22;Reforma Escola Municipal;7363;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;5,0;497,18;2485,9;Compra;Carlos
+1064;2026-06-22;Reforma Escola Municipal;7363;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;129,0;70,25;9062,25;Compra;Rodrigo
+1065;2026-06-22;Reforma Escola Municipal;7363;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;15,0;22,46;336,9;Compra;Fernanda
+1066;2026-06-22;Reforma Escola Municipal;7903;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;4,0;572,93;2291,72;Compra;Fernanda
+1067;2026-06-23;Galpão Serra;2075;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;11,0;143,52;1578,72;Compra;Fernanda
+1068;2026-06-23;Galpão Serra;2075;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;8,0;132,65;1061,2;Compra;Carlos
+1069;2026-06-23;Galpão Serra;5366;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;22,0;20,51;451,22;Compra;Rodrigo
+1070;2026-06-23;Galpão Serra;5366;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;110,0;36,72;4039,2;Compra;Carlos
+1071;2026-06-23;Reforma Escola Municipal;7922;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;33,0;46,11;1521,63;Compra;Fernanda
+1072;2026-06-23;Reforma Escola Municipal;7922;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;8,0;245,78;1966,24;Compra;Carlos
+1073;2026-06-23;Residencial Ipê;6000;Madeireira Tronco Ltda;99940557000170;Tábua de pinus 30 cm x 3 m;Madeira;un;84,0;32,76;2751,84;Compra;Rodrigo
+1074;2026-06-24;Galpão Serra;7721;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;10,0;79,49;794,9;Compra;Fernanda
+1075;2026-06-24;Galpão Serra;7721;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;10,0;46,77;467,7;Compra;Carlos
+1076;2026-06-24;Residencial Ipê;7698;Elétrica Luz Total Ltda;99753645000162;Disjuntor bipolar 32 A;Elétrica;un;14,0;47,62;666,68;Compra;Carlos
+1077;2026-06-24;Residencial Ipê;7698;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;579,21;1737,63;Compra;Fernanda
+1078;2026-06-24;Residencial Ipê;7698;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;8,0;239,95;1919,6;Compra;Carlos
+1079;2026-06-24;Residencial Ipê;7698;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;5,0;81,25;406,25;Compra;Carlos
+1080;2026-06-25;Galpão Serra;2108;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;17,0;134,16;2280,72;Compra;Fernanda
+1081;2026-06-25;Galpão Serra;7306;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;52,0;22,78;1184,56;Compra;Carlos
+1082;2026-06-25;Galpão Serra;7306;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;6,0;511,92;3071,52;Compra;Rodrigo
+1083;2026-06-25;Galpão Serra;7306;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;40,0;71,81;2872,4;Compra;Carlos
+1084;2026-06-25;Galpão Serra;7306;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;3,0;56,86;170,58;Compra;Rodrigo
+1085;2026-06-25;Reforma Escola Municipal;5438;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;145,0;56,08;8131,6;Compra;Rodrigo
+1086;2026-06-25;Reforma Escola Municipal;5438;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;26,0;19,78;514,28;Compra;Carlos
+1087;2026-06-25;Reforma Escola Municipal;5438;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;141,0;14,94;2106,54;Compra;Carlos
+1088;2026-06-25;Reforma Escola Municipal;5438;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;35,0;35,54;1243,9;Compra;Carlos
+1089;2026-06-25;Residencial Ipê;1959;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;30,5;129,2;3940,6;Compra;Fernanda
+1090;2026-06-25;Residencial Ipê;1959;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;24,0;141,44;3394,56;Compra;Rodrigo
+1091;2026-06-25;Residencial Ipê;4487;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;6,0;100,67;604,02;Compra;Carlos
+1092;2026-06-25;Residencial Ipê;4487;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;14,0;151,69;2123,66;Compra;Fernanda
+1093;2026-06-26;Galpão Serra;7262;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;136,0;72,01;9793,36;Compra;Rodrigo
+1094;2026-06-26;Galpão Serra;7732;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 6 mm² (rolo 100 m);Elétrica;rolo;3,0;607,74;1823,22;Compra;Carlos
+1095;2026-06-26;Galpão Serra;7732;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;3,0;79,89;239,67;Compra;Fernanda
+1096;2026-06-26;Reforma Escola Municipal;4612;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;30,5;98,42;3001,81;Compra;Rodrigo
+1097;2026-06-26;Reforma Escola Municipal;4612;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;2,0;146,4;292,8;Compra;Fernanda
+1098;2026-06-26;Reforma Escola Municipal;7399;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;130,0;69,28;9006,4;Compra;Carlos
+1099;2026-06-26;Reforma Escola Municipal;7399;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;17,0;54,4;924,8;Compra;Carlos
+1100;2026-06-26;Reforma Escola Municipal;7399;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;84,0;21,96;1844,64;Compra;Rodrigo
+1101;2026-06-27;Galpão Serra;4591;Pedreira Vale Azul S.A.;99797309000111;Pó de pedra;Agregados;m³;17,0;100,79;1713,43;Compra;Carlos
+1102;2026-06-27;Galpão Serra;4591;Pedreira Vale Azul S.A.;99797309000111;Brita 1;Agregados;m³;5,0;149,14;745,7;Compra;Carlos
+1103;2026-06-27;Galpão Serra;7286;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;5,0;55,1;275,5;Compra;Rodrigo
+1104;2026-06-27;Galpão Serra;8288;Depósito Bom Preço Ltda;99158813000171;Cimento CP II-E 32 50 kg;Cimento e argamassa;saco;150,0;41,18;6177,0;Compra;Carlos
+1105;2026-06-27;Galpão Serra;8369;Depósito Bom Preço Ltda;99158813000171;Bloco de concreto 14x19x39;Alvenaria;un;2256,0;4,1;9249,6;Compra;Carlos
+1106;2026-06-27;Reforma Escola Municipal;5428;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;48,0;20,28;973,44;Compra;Carlos
+1107;2026-06-27;Reforma Escola Municipal;5458;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;48,0;20,81;998,88;Compra;Carlos
+1108;2026-06-27;Reforma Escola Municipal;5458;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;116,0;55,58;6447,28;Compra;Carlos
+1109;2026-06-27;Reforma Escola Municipal;5458;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;42,0;14,41;605,22;Compra;Fernanda
+1110;2026-06-27;Reforma Escola Municipal;7427;Hidro Center Materiais Ltda;99568151000108;"Registro de gaveta 3/4""";Hidráulica;un;21,0;55,05;1156,05;Compra;Fernanda
+1111;2026-06-27;Reforma Escola Municipal;7427;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;4,0;501,06;2004,24;Compra;Rodrigo
+1112;2026-06-27;Residencial Ipê;7678;Elétrica Luz Total Ltda;99753645000162;"Eletroduto corrugado 3/4"" (rolo 50 m)";Elétrica;rolo;12,0;83,57;1002,84;Compra;Fernanda
+1113;2026-06-27;Residencial Ipê;7678;Elétrica Luz Total Ltda;99753645000162;Cabo flexível 2,5 mm² (rolo 100 m);Elétrica;rolo;9,0;252,71;2274,39;Compra;Rodrigo
+1114;2026-06-27;Residencial Ipê;8214;Tintas Arco-Íris Ltda;99616987000130;Selador acrílico 18 L;Pintura;lata;5,0;183,77;918,85;Compra;Rodrigo
+1115;2026-06-27;Residencial Ipê;8214;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;19,0;92,69;1761,11;Compra;Fernanda
+1116;2026-06-27;Residencial Ipê;8214;Tintas Arco-Íris Ltda;99616987000130;Tinta acrílica fosca branca 18 L;Pintura;lata;5,0;331,6;1658,0;Compra;Rodrigo
+1117;2026-06-27;Residencial Ipê;8243;Depósito Bom Preço Ltda;99158813000171;Bloco cerâmico 14x19x29;Alvenaria;un;2341,0;2,4;5618,4;Compra;Fernanda
+1118;2026-06-29;Reforma Escola Municipal;2139;Areal Rio Claro Ltda;99998698000143;Areia fina;Agregados;m³;16,0;133,53;2136,48;Compra;Carlos
+1119;2026-06-29;Reforma Escola Municipal;2139;Areal Rio Claro Ltda;99998698000143;Areia média lavada;Agregados;m³;22,0;143,18;3149,96;Compra;Carlos
+1120;2026-06-29;Reforma Escola Municipal;7424;Hidro Center Materiais Ltda;99568151000108;Caixa d'água 1.000 L;Hidráulica;un;3,0;501,59;1504,77;Compra;Fernanda
+1121;2026-06-29;Residencial Ipê;5222;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 10 mm (barra 12 m);Aço;barra;91,0;55,94;5090,54;Compra;Fernanda
+1122;2026-06-29;Residencial Ipê;5222;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-60 5 mm (barra 12 m);Aço;barra;-15,0;14,82;-222,3;Devolução;Fernanda
+1123;2026-06-29;Residencial Ipê;5222;Aço Forte Distribuidora Ltda;99114170000164;Arame recozido 18;Aço;kg;77,0;20,76;1598,52;Compra;Fernanda
+1124;2026-06-29;Residencial Ipê;5222;Aço Forte Distribuidora Ltda;99114170000164;Vergalhão CA-50 8 mm (barra 12 m);Aço;barra;142,0;35,57;5050,94;Compra;Rodrigo
+1125;2026-06-29;Residencial Ipê;7159;Hidro Center Materiais Ltda;99568151000108;Tubo PVC esgoto 100 mm (6 m);Hidráulica;barra;80,0;68,05;5444,0;Compra;Fernanda
+1126;2026-06-29;Residencial Ipê;7159;Hidro Center Materiais Ltda;99568151000108;Tubo PVC soldável 25 mm (6 m);Hidráulica;barra;90,0;22,3;2007,0;Compra;Rodrigo
+1127;2026-06-29;Residencial Ipê;8240;Tintas Arco-Íris Ltda;99616987000130;Massa corrida PVA 25 kg;Pintura;balde;5,0;90,57;452,85;Compra;Carlos

@@ -1,0 +1,22 @@
+registros únicos no gabarito                            1127
+registros na base limpa                                 1127
+ids do gabarito presentes (sem perda)                   1127
+ids repetidos na base limpa (duplicata não removida)    0
+acerto obra                                             100.0
+acerto fornecedor                                       100.0
+acerto material                                         100.0
+acerto unidade                                          100.0
+acerto nota_fiscal                                      100.0
+acerto cnpj                                             100.0
+acerto comprador                                        100.0
+acerto tipo                                             100.0
+acerto data                                             100.0
+acerto quantidade (todas)                               100.0
+acerto quantidade (fora das pendências)                 100.0
+acerto preco_unitario (todas)                           99.11
+acerto preco_unitario (fora das pendências)             100.0
+acerto valor_total (todas)                              97.43
+acerto valor_total (fora das pendências)                100.0
+erros de conteúdo plantados enviados à conferência      29 de 29
+total R$ base limpa                                     3041062.72
+total R$ gabarito                                       2894893.1
